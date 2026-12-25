@@ -64,7 +64,7 @@ const server = http.createServer((req, res) => {
 
 server.listen(PORT, () => {
   console.log(`\n=============================================================`);
-  console.log(`  CHATBOT ĐỀ THI THPT QUỐC GIA 2025 – 2026 (TOÁN·VĂN·ANH·SỬ)`);
+  console.log(`  CHATBOT ĐỀ THI THPT QUỐC GIA 2025 – 2026 (TOÁN·VĂN·KINH TẾ&PL·SỬ)`);
   console.log(`  Đang chạy tại: http://localhost:${PORT}`);
   console.log(`  Nhấn Ctrl + C để dừng máy chủ.`);
   console.log(`=============================================================\n`);

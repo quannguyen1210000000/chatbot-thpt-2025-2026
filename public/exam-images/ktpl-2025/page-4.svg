@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1273" viewBox="0 0 900 1273">
+  <rect width="900" height="1273" fill="#ffffff"/>
+  <rect x="18" y="18" width="864" height="1237" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+  <!-- Subtle watermark -->
+  <text x="450" y="636.5" text-anchor="middle" font-family="sans-serif" font-size="46" font-weight="bold" fill="#0f172a" fill-opacity="0.025" transform="rotate(-32 450 636.5)">THPT QUỐC GIA 2025 • GIÁO DỤC KINH TẾ VÀ PHÁP LUẬT</text>
+  
+    <g font-family="'Times New Roman', Georgia, serif" fill="#475569">
+      <text x="52" y="40" font-size="12" font-style="italic">Kỳ thi Tốt nghiệp THPT 2025 – Môn Giáo dục Kinh tế và Pháp luật</text>
+      <text x="848" y="40" text-anchor="end" font-size="12" font-weight="bold">Mã đề thi 1001</text>
+      <line x1="52" y1="48" x2="848" y2="48" stroke="#cbd5e1" stroke-width="1"/>
+    </g>
+  
+  <g font-family="'Times New Roman', Georgia, serif" fill="#111827">
+    <rect x="56" y="70" width="788" height="96" rx="3" fill="#fffbeb" stroke="#d97706" stroke-width="0.9"/>
+    <text x="68" y="86" font-size="12" font-style="italic">Công ty TM được cấp phép kinh doanh sản xuất nông sản sạch và phân bón sinh học. Quá trình</text>
+    <text x="68" y="102" font-size="12" font-style="italic">hoạt động, công ty luôn kí hợp đồng lao động, đóng đầy đủ BHXH, BHYT, BHTN cho toàn bộ</text>
+    <text x="68" y="118" font-size="12" font-style="italic">công nhân. Tuy nhiên, để giảm chi phí, phân xưởng số 2 của công ty đã bí mật xả nước thải</text>
+    <text x="68" y="134" font-size="12" font-style="italic">chưa qua xử lí trực tiếp ra sông làm cá chết hàng loạt. Cơ quan chức năng đã lập biên bản</text>
+    <text x="68" y="150" font-size="12" font-style="italic">xử phạt hành chính và yêu cầu khắc phục hậu quả.</text>
+    <text x="52" y="178" font-size="13.5"><tspan font-weight="bold">Câu 1 (Phần II).</tspan> Từ tình huống trên, nhận định nào sau đây Đúng hay Sai?</text>
+    <text x="64" y="196" font-size="13">a) Công ty TM đã thực hiện tốt nghĩa vụ đóng bảo hiểm bắt buộc cho người lao động theo quy</text>
+    <text x="64" y="213" font-size="13">định của pháp luật.</text>
+    <text x="64" y="230" font-size="13">b) Hành vi xả nước thải chưa qua xử lí ra sông của phân xưởng số 2 chỉ vi phạm trách nhiệm</text>
+    <text x="64" y="247" font-size="13">đạo đức, không vi phạm pháp luật.</text>
+    <text x="64" y="264" font-size="13">c) Vì công ty TM đã đóng đủ thuế và bảo hiểm nên được miễn trách nhiệm bồi thường thiệt</text>
+    <text x="64" y="281" font-size="13">hại về môi trường.</text>
+    <text x="64" y="298" font-size="13">d) Cơ quan chức năng lập biên bản xử phạt hành chính Công ty TM là hình thức áp dụng pháp</text>
+    <text x="64" y="315" font-size="13">luật.</text>
+    <rect x="56" y="338" width="788" height="96" rx="3" fill="#fffbeb" stroke="#d97706" stroke-width="0.9"/>
+    <text x="68" y="354" font-size="12" font-style="italic">Vợ chồng anh M và chị N cùng mở cửa hàng kinh doanh đặc sản vùng miền theo mô hình hộ kinh</text>
+    <text x="68" y="370" font-size="12" font-style="italic">doanh cá thể có đăng kí hợp pháp. Khi doanh thu tăng cao, anh M tự ý lấy 300 triệu đồng từ</text>
+    <text x="68" y="386" font-size="12" font-style="italic">tài khoản tiết kiệm chung của hai vợ chồng cho bạn vay không hỏi ý kiến chị N. Biết</text>
+    <text x="68" y="402" font-size="12" font-style="italic">chuyện, chị N bức xúc lớn tiếng xúc phạm danh dự anh M trước mặt nhiều khách hàng và tự ý</text>
+    <text x="68" y="418" font-size="12" font-style="italic">đóng cửa không nộp thuế quý II đúng hạn.</text>
+    <text x="52" y="446" font-size="13.5"><tspan font-weight="bold">Câu 2 (Phần II).</tspan> Từ tình huống trên, nhận định nào sau đây Đúng hay Sai?</text>
+    <text x="64" y="464" font-size="13">a) Anh M có toàn quyền tự ý cho vay 300 triệu đồng từ tài sản chung của hai vợ chồng mà</text>
+    <text x="64" y="481" font-size="13">không cần bàn bạc với chị N.</text>
+    <text x="64" y="498" font-size="13">b) Hành vi xúc phạm danh dự anh M trước mặt khách hàng của chị N vi phạm quyền bình đẳng</text>
+    <text x="64" y="515" font-size="13">trong hôn nhân và gia đình.</text>
+    <text x="64" y="532" font-size="13">c) Việc tự ý không nộp thuế quý II đúng hạn của chị N là vi phạm nghĩa vụ của công dân</text>
+    <text x="64" y="549" font-size="13">trong kinh doanh.</text>
+    <text x="64" y="566" font-size="13">d) Vợ chồng anh M và chị N có quyền bình đẳng trong việc sở hữu, sử dụng và định đoạt tài</text>
+    <text x="64" y="583" font-size="13">sản chung hợp pháp.</text>
+    <rect x="56" y="606" width="788" height="96" rx="3" fill="#fffbeb" stroke="#d97706" stroke-width="0.9"/>
+    <text x="68" y="622" font-size="12" font-style="italic">Trong bối cảnh hội nhập CPTPP, Công ty Dệt may X đã chủ động đầu tư dây chuyền tự động</text>
+    <text x="68" y="638" font-size="12" font-style="italic">hóa, áp dụng tiêu chuẩn sản xuất xanh và truy xuất nguồn gốc nguyên liệu rõ ràng. Nhờ vậy,</text>
+    <text x="68" y="654" font-size="12" font-style="italic">kim ngạch xuất khẩu của công ty sang thị trường Canada và Nhật Bản tăng 35% trong năm</text>
+    <text x="68" y="670" font-size="12" font-style="italic">2024. Tuy nhiên, một số công nhân lớn tuổi chưa kịp đào tạo kĩ năng vận hành máy tự động</text>
+    <text x="68" y="686" font-size="12" font-style="italic">đã phải tạm nghỉ việc để chuyển đổi nghề.</text>
+    <text x="52" y="714" font-size="13.5"><tspan font-weight="bold">Câu 3 (Phần II).</tspan> Từ tình huống trên, nhận định nào sau đây Đúng hay Sai?</text>
+    <text x="64" y="732" font-size="13">a) Công ty X đầu tư sản xuất xanh và truy xuất nguồn gốc thể hiện sự chủ động thích ứng</text>
+    <text x="64" y="749" font-size="13">với yêu cầu của hội nhập kinh tế quốc tế.</text>
+    <text x="64" y="766" font-size="13">b) Tình trạng một số công nhân mất việc do thay đổi công nghệ tự động hóa là biểu hiện của</text>
+    <text x="64" y="783" font-size="13">thất nghiệp chu kì.</text>
+    <text x="64" y="800" font-size="13">c) Việc tham gia CPTPP buộc các doanh nghiệp Việt Nam phải từ bỏ hoàn toàn thị trường nội</text>
+    <text x="64" y="817" font-size="13">địa.</text>
+    <text x="64" y="834" font-size="13">d) Những công nhân đã đóng bảo hiểm thất nghiệp đủ điều kiện theo luật có thể được hỗ trợ</text>
+    <text x="64" y="851" font-size="13">học nghề để chuyển đổi việc làm.</text>
+    <rect x="56" y="874" width="788" height="96" rx="3" fill="#fffbeb" stroke="#d97706" stroke-width="0.9"/>
+    <text x="68" y="890" font-size="12" font-style="italic">Thực hiện chính sách an sinh xã hội, tỉnh K đã triển khai đồng bộ các chương trình hỗ trợ</text>
+    <text x="68" y="906" font-size="12" font-style="italic">vay vốn ưu đãi cho hộ cận nghèo, cấp thẻ bảo hiểm y tế miễn phí cho người dân tộc thiểu số</text>
+    <text x="68" y="922" font-size="12" font-style="italic">ở vùng đặc biệt khó khăn và xây dựng quỹ cứu trợ đột xuất khi có thiên tai. Đồng thời,</text>
+    <text x="68" y="938" font-size="12" font-style="italic">chính quyền tỉnh K công khai ngân sách hỗ trợ trên cổng thông tin điện tử để người dân</text>
+    <text x="68" y="954" font-size="12" font-style="italic">giám sát.</text>
+    <text x="52" y="982" font-size="13.5"><tspan font-weight="bold">Câu 4 (Phần II).</tspan> Từ tình huống trên, nhận định nào sau đây Đúng hay Sai?</text>
+    <text x="64" y="1000" font-size="13">a) Việc hỗ trợ vay vốn ưu đãi cho hộ cận nghèo thuộc chính sách hỗ trợ việc làm, thu nhập</text>
+    <text x="64" y="1017" font-size="13">và giảm nghèo.</text>
+    <text x="64" y="1034" font-size="13">b) Cấp thẻ bảo hiểm y tế miễn phí cho đồng bào vùng khó khăn góp phần bảo đảm dịch vụ xã</text>
+    <text x="64" y="1051" font-size="13">hội cơ bản về chăm sóc sức khỏe.</text>
+    <text x="64" y="1068" font-size="13">c) Quỹ cứu trợ khi xảy ra thiên tai thuộc chính sách trợ giúp xã hội thường xuyên.</text>
+    <text x="64" y="1085" font-size="13">d) Công khai ngân sách hỗ trợ để người dân giám sát góp phần bảo đảm quyền tham gia quản</text>
+    <text x="64" y="1102" font-size="13">lí nhà nước và xã hội của công dân.</text>
+    <text x="450" y="1139" text-anchor="middle" font-size="13.5" font-weight="bold">---------------- HẾT ----------------</text>
+    <text x="450" y="1159" text-anchor="middle" font-size="12" font-style="italic" fill="#475569">- Thí sinh không được sử dụng tài liệu. Giám thị không giải thích gì thêm.</text>
+  </g>
+  <line x1="52" y1="1219" x2="848" y2="1219" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="52" y="1239" font-family="'Times New Roman', Georgia, serif" font-size="12" fill="#475569">Chương trình GDPT 2018 • Ngày thi: 27/06/2025</text>
+  <text x="848" y="1239" text-anchor="end" font-family="'Times New Roman', Georgia, serif" font-size="12.5" font-weight="bold" fill="#111827">Trang 4/4 – Mã đề thi 1001</text>
+</svg>

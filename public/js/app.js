@@ -22,15 +22,14 @@ const state = {
 };
 
 const QUICK_PROMPTS = [
-  '🖼️ Xem hình ảnh đề Toán 2026',
-  '📐 Giải câu 3 phần 3 Toán 2026 (bài hạt cườm)',
+  '🖼️ Xem hình ảnh đề Kinh tế 2026',
+  '⚖️ Giải câu 20 Kinh tế 2026 (hoàn vốn 600tr)',
+  '⚖️ Giải câu 1 phần 2 Kinh tế 2026 (Công ty Y)',
+  '⚖️ So sánh đề Kinh tế 2025 và 2026',
+  '📐 Giải câu 3 phần 3 Toán 2026 (hạt cườm)',
   '📐 Giải câu 4 phần 2 Toán 2026 (Drone Oxyz)',
-  '📐 Giải câu 6 phần 3 Toán 2025 (chỏm cầu)',
   '📖 Phân tích bài thơ Những chiếc lá Văn 2026',
-  '📖 Đề & văn mẫu NLXH Văn 2025',
-  '🌐 Giải câu 27 đến 32 Tiếng Anh 2026',
-  '🏛️ Bảng đáp án Lịch sử 2026',
-  '⚖️ So sánh đề Văn 2025 và 2026'
+  '🏛️ Bảng đáp án Lịch sử 2026'
 ];
 
 let mockController = null;
@@ -250,16 +249,16 @@ function initChat() {
   // Welcome message
   const stats = getExamStats();
   appendChatMessage('bot', {
-    text: `Chào mừng bạn đến với **Chatbot Đề Thi THPT Quốc Gia 2025 – 2026**! 🎓\n\nHệ thống đã tích hợp trọn bộ **${stats.totalExams} đề chính thức** (**Toán, Ngữ văn, Tiếng Anh, Lịch sử** năm **2025 & 2026**) với **${stats.totalQuestions} câu hỏi có lời giải chi tiết từng bước**, **${stats.totalFigures} hình vẽ đồ thị/không gian/sơ đồ SVG** và **50 trang ảnh đề thi chuẩn Bộ GD&ĐT siêu nét**.\n\n👉 Hãy nhấn thử một gợi ý bên trên hoặc gõ câu hỏi bất kỳ (ví dụ: *"Xem ảnh đề Toán 2026"*, *"Giải câu 3 phần 3 Toán 2026"*, *"Văn mẫu Những chiếc lá"*).`,
+    text: `Chào mừng bạn đến với **Chatbot Đề Thi THPT Quốc Gia 2025 – 2026**! 🎓\n\nHệ thống đã tích hợp trọn bộ **${stats.totalExams} đề chính thức** (**Toán học, Ngữ văn, Giáo dục Kinh tế & Pháp luật, Lịch sử** năm **2025 & 2026**) với **${stats.totalQuestions} câu hỏi có lời giải chi tiết từng bước**, **${stats.totalFigures} hình vẽ đồ thị/không gian/sơ đồ SVG** và bộ **ảnh đề thi chuẩn Bộ GD&ĐT siêu nét**.\n\n👉 Hãy nhấn thử một gợi ý bên trên hoặc gõ câu hỏi bất kỳ (ví dụ: *"Xem ảnh đề Kinh tế 2026"*, *"Giải câu 20 Kinh tế 2026"*, *"Giải câu 3 phần 3 Toán 2026"*, *"Văn mẫu Những chiếc lá"*).`,
     images: [
       { url: 'exam-images/toan-2026/page-1.svg', title: 'Đề Toán 2026 (Trang 1)', examId: 'toan-2026' },
       { url: 'exam-images/van-2026/page-1.svg', title: 'Đề Ngữ văn 2026 (Trang 1)', examId: 'van-2026' },
-      { url: 'exam-images/anh-2026/page-1.svg', title: 'Đề Tiếng Anh 2026 (Trang 1)', examId: 'anh-2026' },
+      { url: 'exam-images/ktpl-2026/page-1.svg', title: 'Đề Kinh tế & PL 2026 (Trang 1)', examId: 'ktpl-2026' },
       { url: 'exam-images/su-2026/page-1.svg', title: 'Đề Lịch sử 2026 (Trang 1)', examId: 'su-2026' }
     ],
     actions: [
       { label: '🖼️ Kho Ảnh Đề Thi A4', type: 'switch_tab', tab: 'gallery' },
-      { label: '📚 Giải Chi Tiết 194 Câu', type: 'switch_tab', tab: 'solutions' },
+      { label: `📚 Giải Chi Tiết ${stats.totalQuestions} Câu`, type: 'switch_tab', tab: 'solutions' },
       { label: '⏱️ Thi Thử Chấm Điểm Ngay', type: 'switch_tab', tab: 'mock' }
     ]
   });
@@ -617,9 +616,13 @@ async function bootstrap() {
 
   // Stats badge in header
   const stats = getExamStats();
+  const totalImgFiles = Object.values(state.manifest).reduce(
+    (acc, m) => acc + (m.pages?.length || 0) + (m.figures?.length || 0) + (m.overviewUrl ? 1 : 0),
+    0
+  );
   const statEl = document.getElementById('header-stats');
   if (statEl) {
-    statEl.textContent = `${stats.totalExams} đề chính thức (2025–2026) • ${stats.totalQuestions} câu • 50 ảnh đề & hình vẽ`;
+    statEl.textContent = `${stats.totalExams} đề chính thức (2025–2026) • ${stats.totalQuestions} câu • ${totalImgFiles} ảnh đề & hình vẽ`;
   }
 
   // Nav tabs

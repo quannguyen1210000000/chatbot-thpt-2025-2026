@@ -34,7 +34,7 @@ export function normalizeVi(str) {
 function detectSubject(norm) {
   if (/\b(toan|math|giai tich|hinh hoc|oxyz|tich phan|nguyen ham|xac suat|cap so|hat cuom|drone|chop cut|mat thu|bac thang|da giac)\b/.test(norm)) return 'toan';
   if (/\b(van|ngu van|tho|truyen|nghi luan|doc hieu|nguyen minh chau|nguyen dinh thi|nhung vung troi|nhung chiec la|code va cat|gutenberg|steve jobs|rubric)\b/.test(norm)) return 'van';
-  if (/\b(anh|tieng anh|english|reading|leaflet|greenwashing|project farming|lamborghini|green hands|techworld|notetaking|laptops|travel risks|opportunity cost)\b/.test(norm)) return 'anh';
+  if (/\b(kinh te|phap luat|gdkt|ktpl|kt pl|lam phat|that nghiep|bao hiem|thue|gdp|gni|cpi|cptpp|evfta|wto|cung cau|hoan von|tin dung|cong ty y|ba q|bau cu|hien phap|binh dang gioi|an sinh|tai san chung|doanh thu|ke hoach kinh doanh|trach nhiem xa hoi|unclos|lanh hai)\b/.test(norm)) return 'ktpl';
   if (/\b(su|lich su|history|asean|i an ta|lien hop quoc|dien bien phu|cach mang thang tam|doi moi|nghi quyet 15|phan chau trinh|phan boi chau|hai ba trung|quang trung|ba li|truong sa|lien viet|pa ri)\b/.test(norm)) return 'su';
   return null;
 }
@@ -125,7 +125,7 @@ export async function generateOfflineReply(userMessage, context = {}) {
   // 1. Greeting / overview
   if (/^(xin chao|chao|hello|hi|hey|ban la ai|gioi thieu|help|huong dan|co nhung de nao|danh sach de)/.test(norm) && !subject && !qNum) {
     return {
-      text: `Xin chào! Mình là **Trợ lý AI Ôn thi THPT Quốc gia (2025 – 2026)**.\n\nKho dữ liệu hiện có trọn bộ **${stats.totalExams} đề thi chính thức** (${stats.totalQuestions} câu hỏi + ${stats.totalFigures} hình vẽ đồ thị/hình học/sơ đồ & **50 trang ảnh đề thi A4 siêu nét**):\n- 📐 **Toán học** (2025 & 2026 – Mã 0101): 22 câu/đề (12 TN + 4 Đ/S + 6 Trả lời ngắn)\n- 📖 **Ngữ văn** (2025 & 2026): Nguyên văn ngữ liệu + Đáp án Bộ GD&ĐT + Văn mẫu chuẩn Rubric\n- 🌐 **Tiếng Anh** (2025 & 2026 – Mã 1101): 40 câu/đề (6 dạng bài GDPT 2018)\n- 🏛️ **Lịch sử** (2025 & 2026 – Mã 0801): 28 câu/đề (24 TN + 4 Đ/S tư liệu)\n\nBạn có thể hỏi trực tiếp như:\n- *"Xem hình ảnh đề Toán 2026"*\n- *"Giải chi tiết câu 3 phần 3 Toán 2026 (bài hạt cườm)"*\n- *"Phân tích bài thơ Những chiếc lá Văn 2026"*\n- *"Bảng đáp án Lịch sử 2025"*\n- *"So sánh đề Văn 2025 và 2026"*`,
+      text: `Xin chào! Mình là **Trợ lý AI Ôn thi THPT Quốc gia (2025 – 2026)**.\n\nKho dữ liệu hiện có trọn bộ **${stats.totalExams} đề thi chính thức** (${stats.totalQuestions} câu hỏi + ${stats.totalFigures} hình vẽ đồ thị/hình học/sơ đồ & bộ **ảnh đề thi A4 siêu nét**):\n- 📐 **Toán học** (2025 & 2026 – Mã 0101): 22 câu/đề (12 TN + 4 Đ/S + 6 Trả lời ngắn)\n- 📖 **Ngữ văn** (2025 & 2026): Nguyên văn ngữ liệu + Đáp án Bộ GD&ĐT + Văn mẫu chuẩn Rubric\n- ⚖️ **Giáo dục Kinh tế & Pháp luật** (2025 – Mã 1001 & 2026 – Mã 1026): 28 câu/đề (24 TN + 4 Đ/S tình huống)\n- 🏛️ **Lịch sử** (2025 & 2026 – Mã 0801): 28 câu/đề (24 TN + 4 Đ/S tư liệu)\n\nBạn có thể hỏi trực tiếp như:\n- *"Xem hình ảnh đề Kinh tế 2026"*\n- *"Giải câu 20 Kinh tế 2026 (bài hoàn vốn 600 triệu)"*\n- *"Giải câu 1 phần 2 Kinh tế 2026 (Công ty Y trốn thuế)"*\n- *"Giải chi tiết câu 3 phần 3 Toán 2026 (bài hạt cườm)"*\n- *"Phân tích bài thơ Những chiếc lá Văn 2026"*\n- *"Bảng đáp án Lịch sử 2025"*`,
       actions: [
         { label: '🖼️ Mở Kho Ảnh Đề A4', type: 'switch_tab', tab: 'gallery' },
         { label: '⏱️ Vào Phòng Thi Thử', type: 'switch_tab', tab: 'mock' }
@@ -136,7 +136,7 @@ export async function generateOfflineReply(userMessage, context = {}) {
   // 2. Scoring / structure explanation
   if (/(cach tinh diem|thang diem|cau truc de|diem dung sai|rubric|tru diem)/.test(norm) && !qNum) {
     return {
-      text: `### Thang điểm & Cấu trúc chuẩn Chương trình GDPT 2018 (2025 – 2026)\n\n1. **Môn Toán (90 phút – 22 câu):**\n- **Phần I (12 câu TN):** 0,25 điểm/câu (tối đa 3,0đ).\n- **Phần II (4 câu Đúng/Sai):** Tính lũy tiến từng câu: đúng 1 ý = \`0,1đ\` · 2 ý = \`0,25đ\` · 3 ý = \`0,5đ\` · 4 ý = \`1,0đ\` (tối đa 4,0đ).\n- **Phần III (6 câu Trả lời ngắn):** 0,5 điểm/câu (tối đa 3,0đ).\n\n2. **Môn Ngữ văn (120 phút – Tự luận):**\n- **Đọc hiểu (4,0đ):** 5 câu hỏi ngữ liệu hoàn toàn ngoài SGK.\n- **Viết (6,0đ):** 1 đoạn văn ~200 chữ (2,0đ) + 1 bài văn ~600 chữ (4,0đ).\n- **Điểm mới 2026:** Áp dụng chấm **Rubric** kết hợp đáp án mở; trừ \`0,5đ\` nếu 6–8 lỗi hình thức, trừ \`1,0đ\` nếu 9–12 lỗi, >12 lỗi không vượt quá 2,0đ.\n\n3. **Môn Tiếng Anh (50 phút – 40 câu):** 0,25 điểm/câu, không còn ngữ âm/trọng âm đơn lẻ; gồm Quảng cáo, Tờ rơi, Sắp xếp, Reading Cloze và 2 bài Đọc hiểu.\n\n4. **Môn Lịch sử (50 phút – 28 câu):** 24 câu TN (6,0đ) + 4 câu Đúng/Sai kèm tư liệu gốc (4,0đ).`
+      text: `### Thang điểm & Cấu trúc chuẩn Chương trình GDPT 2018 (2025 – 2026)\n\n1. **Môn Toán (90 phút – 22 câu):**\n- **Phần I (12 câu TN):** 0,25 điểm/câu (tối đa 3,0đ).\n- **Phần II (4 câu Đúng/Sai):** Tính lũy tiến từng câu: đúng 1 ý = \`0,1đ\` · 2 ý = \`0,25đ\` · 3 ý = \`0,5đ\` · 4 ý = \`1,0đ\` (tối đa 4,0đ).\n- **Phần III (6 câu Trả lời ngắn):** 0,5 điểm/câu (tối đa 3,0đ).\n\n2. **Môn Ngữ văn (120 phút – Tự luận):**\n- **Đọc hiểu (4,0đ):** 5 câu hỏi ngữ liệu hoàn toàn ngoài SGK.\n- **Viết (6,0đ):** 1 đoạn văn ~200 chữ (2,0đ) + 1 bài văn ~600 chữ (4,0đ).\n- **Điểm mới 2026:** Áp dụng chấm **Rubric** kết hợp đáp án mở; trừ \`0,5đ\` nếu 6–8 lỗi hình thức, trừ \`1,0đ\` nếu 9–12 lỗi, >12 lỗi không vượt quá 2,0đ.\n\n3. **Môn Giáo dục Kinh tế & Pháp luật (50 phút – 28 câu):** 24 câu TN (6,0đ) + 4 câu Đúng/Sai tình huống thực tế (4,0đ).\n\n4. **Môn Lịch sử (50 phút – 28 câu):** 24 câu TN (6,0đ) + 4 câu Đúng/Sai kèm tư liệu gốc (4,0đ).`
     };
   }
 
@@ -161,8 +161,17 @@ export async function generateOfflineReply(userMessage, context = {}) {
         ]
       };
     }
+    if (subKey === 'ktpl') {
+      return {
+        text: `### So sánh Đề Giáo dục Kinh tế & Pháp luật 2025 vs. 2026\n\n- **Ổn định cấu trúc:** 24 câu trắc nghiệm nhiều lựa chọn (6,0đ) + 4 câu tình huống Đúng/Sai (4,0đ), thời gian 50 phút.\n- **Điểm nổi bật 2025 (Mã 1001):** Trọng tâm nền tảng kinh tế vĩ mô (lạm phát, GDP/GNI, bảo hiểm thất nghiệp, thị trường lao động), hội nhập CPTPP – sở hữu trí tuệ, nguyên tắc pháp chế XHCN và bảo vệ di sản văn hóa.\n- **Điểm nổi bật 2026 (Mã 1026):** Tăng mạnh tính **thực tiễn & tính toán** — bài toán hoàn vốn kinh doanh ($600$ triệu / $10$ tháng + chi phí $50$ triệu = $110$ triệu/tháng), số liệu công nghiệp hỗ trợ năm 2025, cập nhật **Luật BHXH 2024** (trợ cấp hưu trí xã hội từ đủ 75 tuổi), tình huống Công ty Y trốn thuế/túi 50% nhựa, ngoại lệ MFN trong WTO và tài sản chung vợ chồng.`,
+        images: [
+          { url: 'exam-images/ktpl-2025/overview.svg', title: 'Sơ đồ Kinh tế & PL 2025', examId: 'ktpl-2025' },
+          { url: 'exam-images/ktpl-2026/overview.svg', title: 'Sơ đồ Kinh tế & PL 2026', examId: 'ktpl-2026' }
+        ]
+      };
+    }
     return {
-      text: `### So sánh nhanh Kỳ thi Tốt nghiệp THPT 2025 vs. 2026 (GDPT 2018)\n\n- **Toán (0101):** Ổn định 22 câu (12 TN + 4 Đ/S + 6 TLN). Năm 2026 đẩy mạnh bài toán ứng dụng công nghệ (AI y tế, Drone Oxyz, Pin mặt trời, Hạt cườm Elip).\n- **Ngữ văn:** 100% ngữ liệu ngoài SGK. 2025: Văn học + NLXH 4đ; 2026 đảo sang Đọc hiểu KHCN + NLXH 2đ + NLVH 4đ và áp dụng chấm **Rubric**.\n- **Tiếng Anh (1101):** Ổn định 40 câu / 6 dạng bài học thuật C1 (*Greenwashing, Smart Agri* 2025 → *Opportunity Costs, Psychology of Money, Handwriting vs Laptops* 2026).\n- **Lịch sử (0801):** Ổn định 24 TN + 4 Đ/S tư liệu. Năm 2026 nổi bật dấu mốc **40 năm Đổi mới (1986–2026)** và đường lối đối ngoại *"chọn chính nghĩa, không chọn bên"*.`,
+      text: `### So sánh nhanh Kỳ thi Tốt nghiệp THPT 2025 vs. 2026 (GDPT 2018)\n\n- **Toán (0101):** Ổn định 22 câu (12 TN + 4 Đ/S + 6 TLN). Năm 2026 đẩy mạnh bài toán ứng dụng công nghệ (AI y tế, Drone Oxyz, Pin mặt trời, Hạt cườm Elip).\n- **Ngữ văn:** 100% ngữ liệu ngoài SGK. 2025: Văn học + NLXH 4đ; 2026 đảo sang Đọc hiểu KHCN + NLXH 2đ + NLVH 4đ và áp dụng chấm **Rubric**.\n- **Giáo dục Kinh tế & Pháp luật (1001 / 1026):** Ổn định 24 TN + 4 Đ/S tình huống. Năm 2026 tăng mạnh bài toán tính doanh thu hoàn vốn, số liệu 2025 và Luật BHXH mới.\n- **Lịch sử (0801):** Ổn định 24 TN + 4 Đ/S tư liệu. Năm 2026 nổi bật dấu mốc **40 năm Đổi mới (1986–2026)** và đường lối đối ngoại *"chọn chính nghĩa, không chọn bên"*.`,
       actions: [
         { label: '📚 Xem Giải Chi Tiết 8 Đề', type: 'switch_tab', tab: 'solutions' },
         { label: '🖼️ Xem Toàn Bộ Ảnh Đề A4', type: 'switch_tab', tab: 'gallery' }
@@ -372,10 +381,10 @@ export async function generateOfflineReply(userMessage, context = {}) {
 
   // Fallback helpful prompt
   return {
-    text: `Mình chưa khớp chính xác câu hỏi bạn vừa nhập trong kho 8 đề thi 2025–2026.\n\nBạn hãy thử hỏi cụ thể hơn theo mẫu:\n- **Tra câu cụ thể:** *"Giải câu 4 phần 2 Toán 2026"*, *"Câu 11 Toán 2025"*, *"Câu 27 Tiếng Anh 2026"*, *"Câu 1 phần 2 Sử 2025"*\n- **Xem ảnh đề thi:** *"Xem hình ảnh đề Toán 2025"*, *"Ảnh đề Ngữ văn 2026"*\n- **Tra theo chủ đề:** *"bài hạt cườm"*, *"chỏm cầu"*, *"Những chiếc lá"*, *"Steve Jobs Việt Nam"*, *"Greenwashing"*, *"Nghị quyết 15"*\n\n💡 *Mẹo:* Bạn cũng có thể nhấn nút **🔑 Cài đặt Gemini API** ở góc trên để hỏi đáp AI mở rộng mọi câu hỏi ngoài lề!`,
+    text: `Mình chưa khớp chính xác câu hỏi bạn vừa nhập trong kho 8 đề thi 2025–2026.\n\nBạn hãy thử hỏi cụ thể hơn theo mẫu:\n- **Tra câu cụ thể:** *"Giải câu 4 phần 2 Toán 2026"*, *"Câu 20 Kinh tế 2026"*, *"Câu 1 phần 2 Kinh tế 2026"*, *"Câu 1 phần 2 Sử 2025"*\n- **Xem ảnh đề thi:** *"Xem hình ảnh đề Toán 2025"*, *"Ảnh đề Kinh tế 2026"*, *"Ảnh đề Ngữ văn 2026"*\n- **Tra theo chủ đề:** *"bài hạt cườm"*, *"hoàn vốn 600 triệu"*, *"Công ty Y"*, *"Những chiếc lá"*, *"Steve Jobs Việt Nam"*, *"Nghị quyết 15"*\n\n💡 *Mẹo:* Bạn cũng có thể nhấn nút **🔑 Cài đặt Gemini API** ở góc trên để hỏi đáp AI mở rộng mọi câu hỏi ngoài lề!`,
     actions: [
       { label: '🖼️ Xem Kho Ảnh Đề A4', type: 'switch_tab', tab: 'gallery' },
-      { label: '📚 Duyệt 194 Lời Giải', type: 'switch_tab', tab: 'solutions' }
+      { label: '📚 Duyệt Toàn Bộ Lời Giải', type: 'switch_tab', tab: 'solutions' }
     ]
   };
 }
@@ -385,7 +394,7 @@ export async function askGeminiWithRag(userMessage, apiKey, modelName = 'gemini-
   const offlineDraft = await generateOfflineReply(userMessage, context);
 
   const ragContext = offlineDraft.text.slice(0, 4500);
-  const systemInstruction = `Bạn là Gia sư AI chuyên luyện thi Tốt nghiệp THPT Quốc gia Việt Nam (chương trình GDPT 2018, các năm 2025 và 2026) cho 4 môn Toán, Ngữ văn, Tiếng Anh, Lịch sử.
+  const systemInstruction = `Bạn là Gia sư AI chuyên luyện thi Tốt nghiệp THPT Quốc gia Việt Nam (chương trình GDPT 2018, các năm 2025 và 2026) cho 4 môn Toán, Ngữ văn, Giáo dục Kinh tế và Pháp luật, Lịch sử.
 Hãy trả lời bằng tiếng Việt rõ ràng, chính xác, dùng LaTeX ($...$, $$...$$) cho công thức Toán.
 Ưu tiên sử dụng dữ liệu đề thi chính thức đã xác minh dưới đây làm căn cứ tuyệt đối (không bịa sai đáp án chính thức của Bộ GD&ĐT):
 

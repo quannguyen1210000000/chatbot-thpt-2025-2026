@@ -170,27 +170,32 @@ export function buildExamPages(exam, { showAnswers = false } = {}) {
     return pages;
   }
 
-  if (exam.subject === 'su') {
-    // Lịch sử: 4 trang chuẩn (T1: Câu 1–12; T2: Tư liệu & Câu 13–24; T3: P.II Câu 1–2; T4: P.II Câu 3–4)
+  if (exam.subject === 'su' || exam.subject === 'ktpl') {
+    // Lịch sử & GDKT&PL: 4 trang chuẩn (T1: Câu 1–12; T2: Câu 13–24; T3: P.II Câu 1–2; T4: P.II Câu 3–4)
     const [s1, s2] = exam.sections;
-    const midPassage = exam.passages?.[0];
+    const renderedPassages = new Set();
+    const renderQList = (qs) => qs.map((q) => {
+      let pre = '';
+      if (q.passageRef && passagesById[q.passageRef] && !renderedPassages.has(q.passageRef)) {
+        renderedPassages.add(q.passageRef);
+        pre = renderPassageBox(passagesById[q.passageRef]);
+      }
+      return pre + renderQuestionBlock(q, showAnswers);
+    }).join('');
+
     pages.push({
       pageNum: 1,
       label: 'Trang 1 – Phần I (Câu 1–12)',
       bodyHtml: `
         <div class="paper-section-title">${escapeHtml(s1.title)}</div>
         <div class="paper-section-inst">${escapeHtml(s1.instruction)}</div>
-        ${s1.questions.slice(0, 12).map((q) => renderQuestionBlock(q, showAnswers)).join('')}
+        ${renderQList(s1.questions.slice(0, 12))}
       `
     });
     pages.push({
       pageNum: 2,
       label: 'Trang 2 – Phần I (Câu 13–24)',
-      bodyHtml: `
-        ${renderQuestionBlock(s1.questions[12], showAnswers)}
-        ${midPassage ? renderPassageBox(midPassage) : ''}
-        ${s1.questions.slice(13).map((q) => renderQuestionBlock(q, showAnswers)).join('')}
-      `
+      bodyHtml: renderQList(s1.questions.slice(12))
     });
     pages.push({
       pageNum: 3,

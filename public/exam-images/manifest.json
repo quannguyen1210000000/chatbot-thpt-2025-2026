@@ -157,82 +157,67 @@
     "overviewUrl": "exam-images/van-2026/overview.svg",
     "figures": []
   },
-  "anh-2025": {
-    "examId": "anh-2025",
-    "title": "Đề thi Chính thức THPT Quốc gia 2025 – Môn Tiếng Anh (Mã 1101)",
-    "totalPages": 6,
+  "ktpl-2025": {
+    "examId": "ktpl-2025",
+    "title": "Đề thi Chính thức THPT Quốc gia 2025 – Môn Kinh tế & Pháp luật (Mã 1001)",
+    "totalPages": 4,
     "pages": [
       {
         "pageNum": 1,
-        "title": "Trang 1/6",
-        "url": "exam-images/anh-2025/page-1.svg"
+        "title": "Trang 1/4",
+        "url": "exam-images/ktpl-2025/page-1.svg"
       },
       {
         "pageNum": 2,
-        "title": "Trang 2/6",
-        "url": "exam-images/anh-2025/page-2.svg"
+        "title": "Trang 2/4",
+        "url": "exam-images/ktpl-2025/page-2.svg"
       },
       {
         "pageNum": 3,
-        "title": "Trang 3/6",
-        "url": "exam-images/anh-2025/page-3.svg"
+        "title": "Trang 3/4",
+        "url": "exam-images/ktpl-2025/page-3.svg"
       },
       {
         "pageNum": 4,
-        "title": "Trang 4/6",
-        "url": "exam-images/anh-2025/page-4.svg"
-      },
-      {
-        "pageNum": 5,
-        "title": "Trang 5/6",
-        "url": "exam-images/anh-2025/page-5.svg"
-      },
-      {
-        "pageNum": 6,
-        "title": "Trang 6/6",
-        "url": "exam-images/anh-2025/page-6.svg"
+        "title": "Trang 4/4",
+        "url": "exam-images/ktpl-2025/page-4.svg"
       }
     ],
-    "overviewUrl": "exam-images/anh-2025/overview.svg",
+    "overviewUrl": "exam-images/ktpl-2025/overview.svg",
     "figures": []
   },
-  "anh-2026": {
-    "examId": "anh-2026",
-    "title": "Đề thi Chính thức THPT Quốc gia 2026 – Môn Tiếng Anh (Mã 1101)",
-    "totalPages": 6,
+  "ktpl-2026": {
+    "examId": "ktpl-2026",
+    "title": "Đề thi Chính thức THPT Quốc gia 2026 – Môn Kinh tế & Pháp luật (Mã 1026)",
+    "totalPages": 5,
     "pages": [
       {
         "pageNum": 1,
-        "title": "Trang 1/6",
-        "url": "exam-images/anh-2026/page-1.svg"
+        "title": "Trang 1/5",
+        "url": "exam-images/ktpl-2026/page-1.svg"
       },
       {
         "pageNum": 2,
-        "title": "Trang 2/6",
-        "url": "exam-images/anh-2026/page-2.svg"
+        "title": "Trang 2/5",
+        "url": "exam-images/ktpl-2026/page-2.svg"
       },
       {
         "pageNum": 3,
-        "title": "Trang 3/6",
-        "url": "exam-images/anh-2026/page-3.svg"
+        "title": "Trang 3/5",
+        "url": "exam-images/ktpl-2026/page-3.svg"
       },
       {
         "pageNum": 4,
-        "title": "Trang 4/6",
-        "url": "exam-images/anh-2026/page-4.svg"
+        "title": "Trang 4/5",
+        "url": "exam-images/ktpl-2026/page-4.svg"
       },
       {
         "pageNum": 5,
-        "title": "Trang 5/6",
-        "url": "exam-images/anh-2026/page-5.svg"
-      },
-      {
-        "pageNum": 6,
-        "title": "Trang 6/6",
-        "url": "exam-images/anh-2026/page-6.svg"
+        "title": "Trang 5/5",
+        "url": "exam-images/ktpl-2026/page-5.svg"
       }
     ],
-    "overviewUrl": "exam-images/anh-2026/overview.svg",
+    "overviewUrl": "exam-images/ktpl-2026/overview.svg",
     "figures": []
   },
   "su-2025": {

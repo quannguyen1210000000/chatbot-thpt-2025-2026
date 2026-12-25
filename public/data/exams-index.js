@@ -1,6 +1,6 @@
 import { TOAN_EXAMS } from './toan.js';
 import { VAN_EXAMS } from './van.js';
-import { ANH_EXAMS } from './anh.js';
+import { KTPL_EXAMS } from './ktpl.js';
 import { SU_EXAMS } from './su.js';
 
 export const SUBJECT_META = {
@@ -24,15 +24,15 @@ export const SUBJECT_META = {
     duration: '120 phút',
     structure: 'Đọc hiểu (4,0đ) + Viết (6,0đ)'
   },
-  anh: {
-    id: 'anh',
-    name: 'Tiếng Anh',
-    shortName: 'Anh',
-    icon: '🌐',
-    color: '#0d9488',
-    badgeBg: 'rgba(13, 148, 136, 0.12)',
+  ktpl: {
+    id: 'ktpl',
+    name: 'Giáo dục Kinh tế và Pháp luật',
+    shortName: 'Kinh tế & PL',
+    icon: '⚖️',
+    color: '#059669',
+    badgeBg: 'rgba(5, 150, 105, 0.12)',
     duration: '50 phút',
-    structure: '40 câu trắc nghiệm (6 dạng bài)'
+    structure: '24 TN + 4 Đúng/Sai tình huống'
   },
   su: {
     id: 'su',
@@ -49,7 +49,7 @@ export const SUBJECT_META = {
 export const ALL_EXAMS = [
   ...TOAN_EXAMS,
   ...VAN_EXAMS,
-  ...ANH_EXAMS,
+  ...KTPL_EXAMS,
   ...SU_EXAMS
 ];
 

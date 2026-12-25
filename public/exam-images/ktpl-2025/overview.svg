@@ -1,0 +1,28 @@
+<svg viewBox="0 0 680 255" xmlns="http://www.w3.org/2000/svg" class="exam-figure-svg">
+  <rect width="680" height="255" rx="10" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.5"/>
+  <text x="340" y="27" text-anchor="middle" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#065f46">MA TRẬN KIẾN THỨC — ĐỀ KINH TẾ &amp; PHÁP LUẬT THPT 2025 (MÃ 1001)</text>
+  <line x1="70" y1="37" x2="610" y2="37" stroke="#34d399" stroke-width="1"/>
+  <g font-family="sans-serif">
+    <rect x="20" y="52" width="308" height="145" rx="9" fill="#fff" stroke="#059669" stroke-width="1.6"/>
+    <rect x="20" y="52" width="308" height="30" rx="9" fill="#059669"/>
+    <text x="174" y="72" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#fff">MẠCH KINH TẾ HỌC (Lớp 10 – 11 – 12)</text>
+    <text x="34" y="102" font-size="10.2" fill="#1e293b">• Lạm phát vừa phải &amp; siêu lạm phát (C1, C8, C22)</text>
+    <text x="34" y="120" font-size="10.2" fill="#1e293b">• Tăng trưởng GDP, GNI &amp; Phát triển bền vững (C7, C9, C17)</text>
+    <text x="34" y="138" font-size="10.2" fill="#1e293b">• Bảo hiểm thất nghiệp &amp; Thị trường lao động (C3, C15)</text>
+    <text x="34" y="156" font-size="10.2" fill="#1e293b">• Ý tưởng kinh doanh, Trách nhiệm XH doanh nghiệp (C10, C14, C18)</text>
+    <text x="34" y="174" font-size="10.2" fill="#1e293b">• Hội nhập KTQT (CPTPP), Văn hóa tiêu dùng (C12, C23)</text>
+    <text x="34" y="190" font-size="9.5" font-weight="bold" fill="#047857">Chiếm ~50% tổng số câu (kết hợp bài tập tình huống Đ/S)</text>
+
+    <rect x="352" y="52" width="308" height="145" rx="9" fill="#fff" stroke="#0284c7" stroke-width="1.6"/>
+    <rect x="352" y="52" width="308" height="30" rx="9" fill="#0284c7"/>
+    <text x="506" y="72" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#fff">MẠCH PHÁP LUẬT (Hiến pháp 2013 &amp; PL Quốc tế)</text>
+    <text x="366" y="102" font-size="10.2" fill="#1e293b">• Hệ thống chính trị &amp; Nguyên tắc pháp chế XHCN (C2, C16)</text>
+    <text x="366" y="120" font-size="10.2" fill="#1e293b">• Vai trò &amp; đặc điểm pháp luật, Nghĩa vụ thuế (C13, C21, C24)</text>
+    <text x="366" y="138" font-size="10.2" fill="#1e293b">• Bình đẳng dân tộc, Tự do ngôn luận, Danh dự (C4, C6, C20)</text>
+    <text x="366" y="156" font-size="10.2" fill="#1e293b">• Quyền &amp; nghĩa vụ bảo vệ di sản văn hóa, môi trường (C5, C19)</text>
+    <text x="366" y="174" font-size="10.2" fill="#1e293b">• Pháp luật quốc tế &amp; Nội luật hóa CPTPP (C11)</text>
+    <text x="366" y="190" font-size="9.5" font-weight="bold" fill="#0369a1">Key Đ/S 1001: ĐSSĐ • SĐĐĐ • ĐSSĐ • ĐĐSĐ</text>
+  </g>
+  <rect x="20" y="210" width="640" height="30" rx="6" fill="#d1fae5" stroke="#10b981"/>
+  <text x="340" y="229" text-anchor="middle" font-family="sans-serif" font-size="10.2" font-weight="bold" fill="#065f46">Cấu trúc chuẩn GDPT 2018: 24 câu Trắc nghiệm (6,0đ) + 4 câu Tình huống Đúng/Sai (4,0đ) • Thời gian: 50 phút</text>
+</svg>
