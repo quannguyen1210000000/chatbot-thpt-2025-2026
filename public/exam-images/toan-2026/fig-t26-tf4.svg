@@ -1,0 +1,40 @@
+<svg viewBox="0 0 360 250" xmlns="http://www.w3.org/2000/svg" class="exam-figure-svg math-fig">
+  <rect width="360" height="250" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.2"/>
+  <!-- Axes Oxyz centered at O(135, 175) -->
+  <line x1="135" y1="175" x2="135" y2="28" stroke="#475569" stroke-width="1.4"/> <!-- Oz -->
+  <polygon points="131,28 135,19 139,28" fill="#475569"/>
+  <line x1="135" y1="175" x2="320" y2="175" stroke="#475569" stroke-width="1.4"/> <!-- Oy -->
+  <polygon points="320,171 329,175 320,179" fill="#475569"/>
+  <line x1="135" y1="175" x2="55" y2="225" stroke="#475569" stroke-width="1.4"/> <!-- Ox -->
+  <polygon points="52,221 48,229 57,227" fill="#475569"/>
+  <!-- Protective ring (O; 7) in Oxy plane -->
+  <ellipse cx="135" cy="175" rx="74" ry="30" fill="#dbeafe" fill-opacity="0.45" stroke="#2563eb" stroke-width="2"/>
+  <!-- Projection M'H'N' on Oxy -->
+  <line x1="192" y1="132" x2="296" y2="206" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <!-- Drone flight line MN at z = 4 -->
+  <line x1="192" y1="68" x2="296" y2="142" stroke="#dc2626" stroke-width="2.2"/>
+  <!-- H(8,6,4) -> H'(8,6,0) and K on ring -->
+  <line x1="234" y1="98" x2="234" y2="162" stroke="#0f766e" stroke-width="1.6" stroke-dasharray="4,3"/> <!-- HH' = 4 -->
+  <line x1="135" y1="175" x2="234" y2="162" stroke="#2563eb" stroke-width="1.6"/> <!-- OH' = 10 -->
+  <line x1="206" y1="166" x2="234" y2="98" stroke="#16a34a" stroke-width="2.2"/> <!-- HK = 5 (min dist) -->
+  <!-- Points -->
+  <circle cx="135" cy="175" r="3" fill="#0f172a"/>
+  <circle cx="192" cy="68" r="3.5" fill="#dc2626"/>
+  <circle cx="296" cy="142" r="3.5" fill="#dc2626"/>
+  <circle cx="234" cy="98" r="4" fill="#16a34a"/>
+  <circle cx="234" cy="162" r="3" fill="#0f766e"/>
+  <circle cx="206" cy="166" r="3.5" fill="#2563eb"/>
+  <g font-family="'Times New Roman', serif" font-size="12.5" font-weight="bold">
+    <text x="122" y="172">O</text>
+    <text x="142" y="28" font-style="italic">z</text>
+    <text x="328" y="170" font-style="italic">y</text>
+    <text x="42" y="232" font-style="italic">x</text>
+    <text x="172" y="61" fill="#dc2626">M(5;10;4)</text>
+    <text x="298" y="138" fill="#dc2626">N(14;-2;4)</text>
+    <text x="242" y="96" fill="#16a34a">H(8;6;4)</text>
+    <text x="241" y="168" fill="#0f766e">H'(8;6;0)</text>
+    <text x="195" y="182" fill="#2563eb">K</text>
+    <text x="92" y="198" fill="#2563eb" font-family="sans-serif" font-size="10">R = 7</text>
+    <text x="200" y="128" fill="#16a34a" font-family="sans-serif" font-size="10.5">d_min = 5 (50m)</text>
+  </g>
+</svg>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1273" viewBox="0 0 900 1273">
+  <rect width="900" height="1273" fill="#ffffff"/>
+  <rect x="18" y="18" width="864" height="1237" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+  <!-- Subtle watermark -->
+  <text x="450" y="636.5" text-anchor="middle" font-family="sans-serif" font-size="46" font-weight="bold" fill="#0f172a" fill-opacity="0.025" transform="rotate(-32 450 636.5)">THPT QUỐC GIA 2025 • TOÁN HỌC</text>
+  
+    <g font-family="'Times New Roman', Georgia, serif" fill="#475569">
+      <text x="52" y="40" font-size="12" font-style="italic">Kỳ thi Tốt nghiệp THPT 2025 – Môn Toán học</text>
+      <text x="848" y="40" text-anchor="end" font-size="12" font-weight="bold">Mã đề thi 0101</text>
+      <line x1="52" y1="48" x2="848" y2="48" stroke="#cbd5e1" stroke-width="1"/>
+    </g>
+  
+  <g font-family="'Times New Roman', Georgia, serif" fill="#111827">
+    <text x="52" y="74" font-size="13.5"><tspan font-weight="bold">Câu 11 (Có hình vẽ).</tspan> Cho hàm số y = (ax+b)/(cx+d) (ac ≠ 0, ad - bc ≠ 0) có đồ thị như hình vẽ</text>
+    <text x="52" y="92" font-size="13.5">bên. Đường tiệm cận đứng của đồ thị hàm số đã cho có phương trình là</text>
+    <svg x="255" y="106" width="390" height="178" viewBox="0 0 340 260">
+  <rect width="340" height="260" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.2"/>
+  <!-- Grid -->
+  <g stroke="#f1f5f9" stroke-width="1">
+    <line x1="60" y1="20" x2="60" y2="240"/><line x1="100" y1="20" x2="100" y2="240"/>
+    <line x1="140" y1="20" x2="140" y2="240"/><line x1="180" y1="20" x2="180" y2="240"/>
+    <line x1="220" y1="20" x2="220" y2="240"/><line x1="260" y1="20" x2="260" y2="240"/>
+    <line x1="20" y1="50" x2="320" y2="50"/><line x1="20" y1="90" x2="320" y2="90"/>
+    <line x1="20" y1="130" x2="320" y2="130"/><line x1="20" y1="170" x2="320" y2="170"/>
+    <line x1="20" y1="210" x2="320" y2="210"/>
+  </g>
+  <!-- Axes: Origin O at (180, 170), scale 40px = 1 unit -->
+  <line x1="22" y1="170" x2="315" y2="170" stroke="#111827" stroke-width="1.6"/>
+  <polygon points="315,166 324,170 315,174" fill="#111827"/>
+  <line x1="180" y1="242" x2="180" y2="22" stroke="#111827" stroke-width="1.6"/>
+  <polygon points="176,22 180,13 184,22" fill="#111827"/>
+  <!-- Asymptotes: x = -1 -> X = 140; y = 2 -> Y = 90 -->
+  <line x1="140" y1="22" x2="140" y2="240" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <line x1="25" y1="90" x2="312" y2="90" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <!-- Hyperbola y = (2x+1)/(x+1) = 2 - 1/(x+1) -->
+  <!-- Left branch (x < -1): (-4, 2.33)->(20,76.7), (-2,3)->(100,50), (-1.5,4)->(120,10) -->
+  <path d="M 28 78 C 75 72, 108 58, 128 24" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <!-- Right branch (x > -1): (-0.7,-1.33)->(152,223), (-0.5,0)->(160,170), (0,1)->(180,130), (1,1.5)->(220,110), (3,1.75)->(300,100) -->
+  <path d="M 150 236 C 156 190, 165 152, 180 130 C 202 108, 245 101, 308 97" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <!-- Key points -->
+  <circle cx="140" cy="90" r="3" fill="#dc2626"/>
+  <circle cx="180" cy="130" r="2.8" fill="#111827"/>
+  <circle cx="160" cy="170" r="2.8" fill="#111827"/>
+  <!-- Labels -->
+  <g font-family="'Times New Roman', serif" font-size="13" fill="#111827">
+    <text x="315" y="186" font-style="italic">x</text>
+    <text x="188" y="25" font-style="italic">y</text>
+    <text x="186" y="185" font-style="italic">O</text>
+    <text x="122" y="186" fill="#dc2626" font-weight="bold">-1</text>
+    <text x="186" y="86" fill="#2563eb" font-weight="bold">2</text>
+    <text x="187" y="135">1</text>
+    <text x="34" y="84" font-size="11" fill="#2563eb" font-style="italic">y = 2</text>
+    <text x="86" y="232" font-size="11" fill="#dc2626" font-style="italic">x = -1</text>
+  </g>
+</svg>
+    <text x="62" y="296" font-size="13">A. y = 2</text>
+    <text x="257" y="296" font-size="13">B. x = -1</text>
+    <text x="452" y="296" font-size="13">C. y = -1</text>
+    <text x="647" y="296" font-size="13">D. x = 2</text>
+    <text x="52" y="326" font-size="13.5"><tspan font-weight="bold">Câu 12.</tspan> Cho hình chóp S.ABC có SA ⊥ (ABC), tam giác ABC vuông tại A và SA = 3, AB = 4, AC = 5.</text>
+    <text x="52" y="344" font-size="13.5">Thể tích của khối chóp S.ABC bằng</text>
+    <text x="62" y="364" font-size="13">A. 60</text>
+    <text x="257" y="364" font-size="13">B. 20</text>
+    <text x="452" y="364" font-size="13">C. 30</text>
+    <text x="647" y="364" font-size="13">D. 10</text>
+    <text x="52" y="394" font-size="14.5" font-weight="bold" fill="#0f172a">PHẦN II. Câu trắc nghiệm đúng sai (4 câu – 4,0 điểm)</text>
+    <text x="52" y="414" font-size="12.5" font-style="italic" fill="#334155">Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn Đúng</text>
+    <text x="52" y="431" font-size="12.5" font-style="italic" fill="#334155">hoặc Sai.</text>
+    <text x="52" y="454" font-size="13.5"><tspan font-weight="bold">Câu 1 (Phần II).</tspan> Cho hàm số f(x) = x^3 - 12x - 8.</text>
+    <text x="64" y="472" font-size="13">a) Đạo hàm của hàm số đã cho là f&apos;(x) = 3x^2 - 12.</text>
+    <text x="64" y="489" font-size="13">b) Hàm số đã cho đồng biến trên khoảng (-2; 2).</text>
+    <text x="64" y="506" font-size="13">c) Giá trị cực tiểu của hàm số đã cho bằng 8.</text>
+    <text x="64" y="523" font-size="13">d) Giá trị lớn nhất của hàm số f(x) trên đoạn [-3; 3] bằng 24.</text>
+    <text x="52" y="550" font-size="13.5"><tspan font-weight="bold">Câu 2 (Phần II).</tspan> Trong nuôi trồng thủy sản, người ta sử dụng một loại thuốc trị bệnh một lần</text>
+    <text x="52" y="568" font-size="13.5">và theo dõi nồng độ thuốc tồn dư y(t) (đơn vị: mg/lít) trong nước tại thời điểm t ngày (t ≥</text>
+    <text x="52" y="586" font-size="13.5">0), thỏa mãn y(t) &gt; 0 và y&apos;(t) = k · y(t) (k ≠ 0). Đo tại t = 6 (ngày) và t = 12 (ngày) thu</text>
+    <text x="52" y="604" font-size="13.5">được y(6) = 2 mg/lít và y(12) = 1 mg/lít. Đặt y(t) = e^{g(t)} (t ≥ 0).</text>
+    <text x="64" y="622" font-size="13">a) g(t) = kt + C với C là một hằng số xác định.</text>
+    <text x="64" y="639" font-size="13">b) C = 3\ln 2.</text>
+    <text x="64" y="656" font-size="13">c) k = -(\ln 2)/(6).</text>
+    <text x="64" y="673" font-size="13">d) Tại thời điểm t = 18 ngày, nồng độ thuốc tồn dư trong nước lớn hơn 0,6 mg/lít.</text>
+    <text x="52" y="700" font-size="13.5"><tspan font-weight="bold">Câu 3 (Phần II).</tspan> Trong không gian Oxyz (đơn vị mỗi trục 1 m), cho điểm A(5; 5; 0). Một hạt</text>
+    <text x="52" y="718" font-size="13.5">chuyển động thẳng từ A hướng tới B với tốc độ v(t) = β t + 300 (m/s, β &gt; 0, 0 ≤ t ≤ 6). Tại t</text>
+    <text x="52" y="736" font-size="13.5">= 0 vật ở A; sau 2 giây vật đi được quãng đường 604 m. Gọi u⃗ = (a; b; c) là vectơ đơn vị</text>
+    <text x="52" y="754" font-size="13.5">(|u⃗| = 1) cùng hướng với AB⃗, hợp với i⃗, j⃗, k⃗ các góc lần lượt là 60^°, 60^°, 45^°.</text>
+    <text x="64" y="772" font-size="13">a) a = \cos 60^°.</text>
+    <text x="64" y="789" font-size="13">b) Phương trình đường thẳng AB là (x-5)/(1) = (y-5)/(1) = (z-0)/(2).</text>
+    <text x="64" y="806" font-size="13">c) β = 2.</text>
+    <text x="64" y="823" font-size="13">d) Giả sử sau 5 giây kể từ thời điểm ban đầu, vật đến điểm B(x_B; y_B; z_B). Khi đó x_B &gt;</text>
+    <text x="64" y="840" font-size="13">768.</text>
+    <text x="52" y="867" font-size="13.5"><tspan font-weight="bold">Câu 4 (Phần II).</tspan> Một phần mềm nhận dạng tin nhắn quảng cáo trên điện thoại dựa theo từ khóa.</text>
+    <text x="52" y="885" font-size="13.5">Trong tất cả tin nhắn gửi đến, có 15\% bị đánh dấu. Trong số bị đánh dấu, có 10\% không phải</text>
+    <text x="52" y="903" font-size="13.5">quảng cáo. Trong số không bị đánh dấu, có 5\% là quảng cáo. Chọn ngẫu nhiên một tin nhắn gửi</text>
+    <text x="52" y="921" font-size="13.5">đến.</text>
+    <text x="64" y="939" font-size="13">a) Xác suất để tin nhắn đó không bị đánh dấu bằng 0,85.</text>
+    <text x="64" y="956" font-size="13">b) Xác suất để tin nhắn đó không phải là quảng cáo, biết rằng nó không bị đánh dấu, bằng</text>
+    <text x="64" y="973" font-size="13">0,95.</text>
+    <text x="64" y="990" font-size="13">c) Xác suất để tin nhắn đó không phải là quảng cáo bằng 0,85.</text>
+    <text x="64" y="1007" font-size="13">d) Xác suất để tin nhắn đó không bị đánh dấu, biết rằng nó không phải là quảng cáo, lớn</text>
+    <text x="64" y="1024" font-size="13">hơn 0,95.</text>
+    <text x="52" y="1051" font-size="14.5" font-weight="bold" fill="#0f172a">PHẦN III. Câu trắc nghiệm trả lời ngắn (6 câu – 3,0 điểm)</text>
+    <text x="52" y="1071" font-size="12.5" font-style="italic" fill="#334155">Thí sinh trả lời từ câu 1 đến câu 6. Điền kết quả số vào ô đáp án (0,5 điểm/câu).</text>
+  </g>
+  <line x1="52" y1="1219" x2="848" y2="1219" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="52" y="1239" font-family="'Times New Roman', Georgia, serif" font-size="12" fill="#475569">Chương trình GDPT 2018 • Ngày thi: 26/06/2025</text>
+  <text x="848" y="1239" text-anchor="end" font-family="'Times New Roman', Georgia, serif" font-size="12.5" font-weight="bold" fill="#111827">Trang 2/4 – Mã đề thi 0101</text>
+</svg>

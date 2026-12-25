@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1273" viewBox="0 0 900 1273">
+  <rect width="900" height="1273" fill="#ffffff"/>
+  <rect x="18" y="18" width="864" height="1237" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+  <!-- Subtle watermark -->
+  <text x="450" y="636.5" text-anchor="middle" font-family="sans-serif" font-size="46" font-weight="bold" fill="#0f172a" fill-opacity="0.025" transform="rotate(-32 450 636.5)">THPT QUỐC GIA 2025 • TOÁN HỌC</text>
+  
+    <g font-family="'Times New Roman', Georgia, serif" fill="#475569">
+      <text x="52" y="40" font-size="12" font-style="italic">Kỳ thi Tốt nghiệp THPT 2025 – Môn Toán học</text>
+      <text x="848" y="40" text-anchor="end" font-size="12" font-weight="bold">Mã đề thi 0101</text>
+      <line x1="52" y1="48" x2="848" y2="48" stroke="#cbd5e1" stroke-width="1"/>
+    </g>
+  
+  <g font-family="'Times New Roman', Georgia, serif" fill="#111827">
+    <text x="52" y="74" font-size="13.5"><tspan font-weight="bold">Câu 1 (Phần III).</tspan> Bạn Nam chọn ngẫu nhiên 6 số từ tập S = {11; 12; 13; 14; 15; 16; 17; 18; 19}</text>
+    <text x="52" y="92" font-size="13.5">và xếp vào 6 vị trí A, B, C, M, N, P như hình vẽ. Mật thư được giải nếu các bộ ba (A, M, B),</text>
+    <text x="52" y="110" font-size="13.5">(B, N, C), (C, P, A) tạo thành các cấp số cộng theo thứ tự đó. Gọi xác suất giải được mật thư</text>
+    <text x="52" y="128" font-size="13.5">là a. Tính giá trị của (1)/(a).</text>
+    <svg x="255" y="142" width="390" height="178" viewBox="0 0 320 250">
+  <rect width="320" height="250" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.2"/>
+  <!-- Triangle A(160,42), B(56,212), C(264,212) -->
+  <polygon points="160,42 56,212 264,212" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <!-- Midpoints M(108,127), N(160,212), P(212,127) -->
+  <g fill="#ffffff" stroke="#1d4ed8" stroke-width="2">
+    <circle cx="160" cy="42" r="15"/>
+    <circle cx="56" cy="212" r="15"/>
+    <circle cx="264" cy="212" r="15"/>
+    <circle cx="108" cy="127" r="15" stroke="#0f766e"/>
+    <circle cx="160" cy="212" r="15" stroke="#0f766e"/>
+    <circle cx="212" cy="127" r="15" stroke="#0f766e"/>
+  </g>
+  <g font-family="'Times New Roman', serif" font-size="14" font-weight="bold" text-anchor="middle">
+    <text x="160" y="47" fill="#1d4ed8">A</text>
+    <text x="56" y="217" fill="#1d4ed8">B</text>
+    <text x="264" y="217" fill="#1d4ed8">C</text>
+    <text x="108" y="132" fill="#0f766e">M</text>
+    <text x="160" y="217" fill="#0f766e">N</text>
+    <text x="212" y="132" fill="#0f766e">P</text>
+  </g>
+  <text x="160" y="242" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#475569">(A, M, B), (B, N, C), (C, P, A) là các cấp số cộng</text>
+</svg>
+    <text x="64" y="334" font-size="13" font-style="italic" fill="#475569">Đáp số: ............................</text>
+    <text x="52" y="362" font-size="13.5"><tspan font-weight="bold">Câu 2 (Phần III).</tspan> Một doanh nghiệp sản xuất x sản phẩm/tháng (x ∈ ℕ^*; 1 ≤ x ≤ 4500) có doanh</text>
+    <text x="52" y="380" font-size="13.5">thu F(x) = -0,01x^2 + 300x (nghìn đồng) và chi phí bình quân G(x) = (30000)/(x) + 200 (nghìn</text>
+    <text x="52" y="398" font-size="13.5">đồng/sản phẩm). Cần sản xuất ít nhất bao nhiêu sản phẩm để lợi nhuận lớn hơn 100 triệu đồng?</text>
+    <text x="64" y="420" font-size="13" font-style="italic" fill="#475569">Đáp số: ............................</text>
+    <text x="52" y="448" font-size="13.5"><tspan font-weight="bold">Câu 3 (Phần III).</tspan> CLB thiện nguyện bán 2 thực đơn: Thực đơn 1 giá 30 nghìn đồng (2 cốc nước</text>
+    <text x="52" y="466" font-size="13.5">chanh + 1 túi khoai chiên); Thực đơn 2 giá 50 nghìn đồng (3 cốc nước chanh + 2 túi khoai</text>
+    <text x="52" y="484" font-size="13.5">chiên). CLB chỉ làm được tối đa 165 cốc nước chanh và 100 túi khoai chiên. Số tiền lớn nhất</text>
+    <text x="52" y="502" font-size="13.5">thu được bằng bao nhiêu nghìn đồng?</text>
+    <text x="64" y="524" font-size="13" font-style="italic" fill="#475569">Đáp số: ............................</text>
+    <text x="52" y="552" font-size="13.5"><tspan font-weight="bold">Câu 4 (Phần III — Có hình vẽ).</tspan> Cho hình chóp S.ABCD có đáy ABCD là hình thoi với ∠ABC = 60^°</text>
+    <text x="52" y="570" font-size="13.5">và AB = 2. Hình chiếu vuông góc của S lên (ABCD) là trọng tâm H của △ ABC và SH = √(3). Tính</text>
+    <text x="52" y="588" font-size="13.5">khoảng cách giữa hai đường thẳng AC và SD (làm tròn đến hàng phần trăm).</text>
+    <svg x="255" y="602" width="390" height="178" viewBox="0 0 340 250">
+  <rect width="340" height="250" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.2"/>
+  <!-- Rhombus ABCD: A(115,155), B(55,212), C(215,212), D(275,155), O(165,183.5) -->
+  <!-- Centroid H of ABC: (115+55+215)/3 = 128.3, (155+212+212)/3 = 193 -->
+  <!-- Apex S directly above H: S(128, 38) -->
+  <!-- Hidden edges (dashed) -->
+  <g stroke="#64748b" stroke-width="1.3" stroke-dasharray="5,4">
+    <line x1="115" y1="155" x2="275" y2="155"/> <!-- AD -->
+    <line x1="115" y1="155" x2="55" y2="212"/>  <!-- AB -->
+    <line x1="115" y1="155" x2="215" y2="212"/> <!-- AC -->
+    <line x1="55" y1="212" x2="275" y2="155"/>  <!-- BD -->
+    <line x1="128" y1="38" x2="115" y2="155"/>  <!-- SA -->
+    <line x1="128" y1="38" x2="128" y2="193" stroke="#dc2626" stroke-width="1.6"/> <!-- SH -->
+  </g>
+  <!-- Visible edges -->
+  <g stroke="#0f172a" stroke-width="1.8">
+    <line x1="55" y1="212" x2="215" y2="212"/>  <!-- BC -->
+    <line x1="215" y1="212" x2="275" y2="155"/> <!-- CD -->
+    <line x1="128" y1="38" x2="55" y2="212"/>   <!-- SB -->
+    <line x1="128" y1="38" x2="215" y2="212"/>  <!-- SC -->
+    <line x1="128" y1="38" x2="275" y2="155"/>  <!-- SD -->
+  </g>
+  <!-- Highlight distance segment from O to SD -->
+  <line x1="165" y1="183.5" x2="232" y2="121" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="128" cy="193" r="3" fill="#dc2626"/>
+  <circle cx="165" cy="183.5" r="3" fill="#2563eb"/>
+  <circle cx="128" cy="38" r="3" fill="#0f172a"/>
+  <!-- Right angle symbol at H -->
+  <polyline points="128,183 138,180 138,190" fill="none" stroke="#dc2626" stroke-width="1.2"/>
+  <g font-family="'Times New Roman', serif" font-size="13.5" font-weight="bold" fill="#0f172a">
+    <text x="124" y="28">S</text>
+    <text x="103" y="150">A</text>
+    <text x="41" y="220">B</text>
+    <text x="219" y="224">C</text>
+    <text x="282" y="158">D</text>
+    <text x="115" y="205" fill="#dc2626">H</text>
+    <text x="168" y="198" fill="#2563eb">O</text>
+  </g>
+  <text x="170" y="242" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#475569">SH = √3 ⊥ (ABCD), đáy hình thoi cạnh 2, ∠ABC = 60°</text>
+</svg>
+    <text x="64" y="794" font-size="13" font-style="italic" fill="#475569">Đáp số: ............................</text>
+    <text x="52" y="822" font-size="13.5"><tspan font-weight="bold">Câu 5 (Phần III).</tspan> Có 4 ngăn sách đánh số 1, 2, 3, 4 và 7 quyển sách khác nhau. Bạn An xếp hết</text>
+    <text x="52" y="840" font-size="13.5">7 quyển vào 4 ngăn sao cho mỗi ngăn có ít nhất 1 quyển và có tính thứ tự trái sang phải trong</text>
+    <text x="52" y="858" font-size="13.5">từng ngăn. Gọi T là số cách xếp khác nhau. Tính (T)/(100).</text>
+    <text x="64" y="880" font-size="13" font-style="italic" fill="#475569">Đáp số: ............................</text>
+  </g>
+  <line x1="52" y1="1219" x2="848" y2="1219" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="52" y="1239" font-family="'Times New Roman', Georgia, serif" font-size="12" fill="#475569">Chương trình GDPT 2018 • Ngày thi: 26/06/2025</text>
+  <text x="848" y="1239" text-anchor="end" font-family="'Times New Roman', Georgia, serif" font-size="12.5" font-weight="bold" fill="#111827">Trang 3/4 – Mã đề thi 0101</text>
+</svg>

@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1273" viewBox="0 0 900 1273">
+  <rect width="900" height="1273" fill="#ffffff"/>
+  <rect x="18" y="18" width="864" height="1237" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+  <!-- Subtle watermark -->
+  <text x="450" y="636.5" text-anchor="middle" font-family="sans-serif" font-size="46" font-weight="bold" fill="#0f172a" fill-opacity="0.025" transform="rotate(-32 450 636.5)">THPT QUỐC GIA 2026 • TOÁN HỌC</text>
+  
+    <g font-family="'Times New Roman', Georgia, serif" fill="#475569">
+      <text x="52" y="40" font-size="12" font-style="italic">Kỳ thi Tốt nghiệp THPT 2026 – Môn Toán học</text>
+      <text x="848" y="40" text-anchor="end" font-size="12" font-weight="bold">Mã đề thi 0101</text>
+      <line x1="52" y1="48" x2="848" y2="48" stroke="#cbd5e1" stroke-width="1"/>
+    </g>
+  
+  <g font-family="'Times New Roman', Georgia, serif" fill="#111827">
+    <text x="52" y="74" font-size="13.5"><tspan font-weight="bold">Câu 1 (Phần III — Có hình vẽ).</tspan> Cho hình lập phương ABCD.MNPQ có cạnh bằng 6 (các cạnh bên AM,</text>
+    <text x="52" y="92" font-size="13.5">BN, CP, DQ). Gọi E là trung điểm của AB. Tính khoảng cách từ điểm P đến mặt phẳng (MED) (làm</text>
+    <text x="52" y="110" font-size="13.5">tròn đến hàng phần trăm).</text>
+    <svg x="255" y="124" width="390" height="178" viewBox="0 0 330 245">
+  <rect width="330" height="245" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.2"/>
+  <!-- Cube ABCD.MNPQ: A(105,152), B(55,205), C(200,205), D(250,152) -->
+  <!-- Top MNPQ: M(105,42), N(55,95), P(200,95), Q(250,42) -->
+  <!-- Midpoint E of AB: (80, 178.5) -->
+  <!-- Shaded plane (MED) -->
+  <polygon points="105,42 80,178.5 250,152" fill="#bfdbfe" fill-opacity="0.55" stroke="#2563eb" stroke-width="1.6"/>
+  <!-- Dashed hidden edges -->
+  <g stroke="#64748b" stroke-width="1.3" stroke-dasharray="4,3">
+    <line x1="105" y1="152" x2="250" y2="152"/> <!-- AD -->
+    <line x1="105" y1="152" x2="55" y2="205"/>  <!-- AB -->
+    <line x1="105" y1="152" x2="105" y2="42"/>  <!-- AM -->
+    <line x1="80" y1="178.5" x2="250" y2="152" stroke="#2563eb" stroke-width="1.6"/> <!-- ED -->
+  </g>
+  <!-- Solid visible edges -->
+  <g stroke="#0f172a" stroke-width="1.8" fill="none">
+    <polyline points="55,205 200,205 250,152"/>
+    <polygon points="105,42 55,95 200,95 250,42"/>
+    <line x1="55" y1="95" x2="55" y2="205"/>
+    <line x1="200" y1="95" x2="200" y2="205"/>
+    <line x1="250" y1="42" x2="250" y2="152"/>
+  </g>
+  <circle cx="80" cy="178.5" r="3.5" fill="#2563eb"/>
+  <circle cx="200" cy="95" r="4" fill="#dc2626"/>
+  <g font-family="'Times New Roman', serif" font-size="13.5" font-weight="bold" fill="#0f172a">
+    <text x="112" y="147">A</text><text x="41" y="212">B</text>
+    <text x="206" y="214">C</text><text x="256" y="156">D</text>
+    <text x="98" y="34">M</text><text x="40" y="98">N</text>
+    <text x="205" y="109" fill="#dc2626">P</text><text x="256" y="45">Q</text>
+    <text x="64" y="177" fill="#2563eb">E</text>
+  </g>
+  <text x="165" y="236" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#475569">Cạnh a = 6, E trung điểm AB → d(P, (MED)) = 3√6 ≈ 7,35</text>
+</svg>
+    <text x="64" y="316" font-size="13" font-style="italic" fill="#475569">Đáp số: ............................</text>
+    <text x="52" y="344" font-size="13.5"><tspan font-weight="bold">Câu 2 (Phần III — Có hình vẽ).</tspan> Bạn Bình điền tất cả 15 số thuộc S =</text>
+    <text x="52" y="362" font-size="13.5">{0;1;2;3;4;5;6;7;8;10;11;12;15;16;20} vào 15 ô vuông trong bảng bậc thang (hình vẽ) sao cho</text>
+    <text x="52" y="380" font-size="13.5">hiệu 2 số bất kì trên cùng một hàng hoặc cùng một cột đều không chia hết cho 5. Gọi H là số</text>
+    <text x="52" y="398" font-size="13.5">cách điền thỏa mãn. Tính (H)/(30).</text>
+    <svg x="255" y="412" width="390" height="178" viewBox="0 0 300 245">
+  <rect width="300" height="245" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.2"/>
+  <g transform="translate(55, 22)" stroke="#1e293b" stroke-width="1.6">
+    <!-- Row 1: 5 cells -->
+    <rect x="0" y="0" width="38" height="38" fill="#f8fafc"/>
+    <rect x="38" y="0" width="38" height="38" fill="#f8fafc"/>
+    <rect x="76" y="0" width="38" height="38" fill="#f8fafc"/>
+    <rect x="114" y="0" width="38" height="38" fill="#f8fafc"/>
+    <rect x="152" y="0" width="38" height="38" fill="#dbeafe"/>
+    <!-- Row 2: 4 cells -->
+    <rect x="0" y="38" width="38" height="38" fill="#f8fafc"/>
+    <rect x="38" y="38" width="38" height="38" fill="#f8fafc"/>
+    <rect x="76" y="38" width="38" height="38" fill="#f8fafc"/>
+    <rect x="114" y="38" width="38" height="38" fill="#dbeafe"/>
+    <!-- Row 3: 3 cells -->
+    <rect x="0" y="76" width="38" height="38" fill="#f8fafc"/>
+    <rect x="38" y="76" width="38" height="38" fill="#f8fafc"/>
+    <rect x="76" y="76" width="38" height="38" fill="#dbeafe"/>
+    <!-- Row 4: 2 cells -->
+    <rect x="0" y="114" width="38" height="38" fill="#f8fafc"/>
+    <rect x="38" y="114" width="38" height="38" fill="#dbeafe"/>
+    <!-- Row 5: 1 cell -->
+    <rect x="0" y="152" width="38" height="38" fill="#dbeafe"/>
+    <!-- Mod 5 diagonal hint -->
+    <g font-family="sans-serif" font-size="10.5" fill="#1d4ed8" stroke="none" text-anchor="middle" font-weight="bold">
+      <text x="171" y="23">⋮5</text><text x="133" y="61">⋮5</text>
+      <text x="95" y="99">⋮5</text><text x="57" y="137">⋮5</text><text x="19" y="175">⋮5</text>
+    </g>
+  </g>
+  <text x="150" y="232" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#475569">Bảng bậc thang 15 ô (5–4–3–2–1) • H = 5!·4!·3!·2!·1!</text>
+</svg>
+    <text x="64" y="604" font-size="13" font-style="italic" fill="#475569">Đáp số: ............................</text>
+    <text x="52" y="632" font-size="13.5"><tspan font-weight="bold">Câu 3 (Phần III — Có hình vẽ).</tspan> Chế tác hạt cườm bằng cách quay nửa trên elip (x^2)/(1,5^2) +</text>
+    <text x="52" y="650" font-size="13.5">(y^2)/(1^2) = 1 quanh trục Ox (đơn vị cm), rồi khoan lỗ hình trụ bán kính R = 0,2 cm dọc theo</text>
+    <text x="52" y="668" font-size="13.5">trục xoay Ox. Tính thể tích hạt cườm (cm^3, làm tròn đến hàng phần trăm).</text>
+    <svg x="255" y="682" width="390" height="178" viewBox="0 0 380 230">
+  <rect width="380" height="230" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.2"/>
+  <!-- Left: 2D cross section in Oxy -->
+  <g transform="translate(10, 10)">
+    <text x="95" y="15" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#334155">Mặt cắt trục tọa độ Oxy</text>
+    <!-- Origin (95, 145), scale 50px = 1cm -->
+    <!-- Upper half ellipse rx=75 (1.5), ry=50 (1.0) -->
+    <path d="M 20 145 A 75 50 0 0 1 170 145 Z" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+    <!-- Drilled cylinder zone y <= 0.2 (10px high) -->
+    <rect x="20" y="135" width="150" height="10" fill="#ffffff" fill-opacity="0.85"/>
+    <line x1="15" y1="135" x2="178" y2="135" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="4,3"/>
+    <!-- Axes -->
+    <line x1="8" y1="145" x2="184" y2="145" stroke="#0f172a" stroke-width="1.4"/>
+    <line x1="95" y1="170" x2="95" y2="70" stroke="#0f172a" stroke-width="1.4"/>
+    <g font-family="'Times New Roman', serif" font-size="11.5" fill="#0f172a">
+      <text x="178" y="160" font-style="italic">x</text><text x="100" y="76" font-style="italic">y</text>
+      <text x="99" y="158" font-style="italic">O</text>
+      <text x="163" y="158">1,5</text><text x="9" y="158">-1,5</text>
+      <text x="100" y="92">1</text>
+      <text x="140" y="131" fill="#dc2626" font-size="10">y = 0,2</text>
+    </g>
+  </g>
+  <!-- Right: 3D bead -->
+  <g transform="translate(215, 15)">
+    <text x="75" y="10" text-anchor="middle" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#334155">Hạt cườm 3D sau khoan</text>
+    <ellipse cx="75" cy="110" rx="64" ry="44" fill="#fde68a" stroke="#b45309" stroke-width="1.8"/>
+    <!-- Left & Right drill holes -->
+    <ellipse cx="14" cy="110" rx="5" ry="11" fill="#ffffff" stroke="#b45309" stroke-width="1.4"/>
+    <ellipse cx="136" cy="110" rx="5" ry="11" fill="#e2e8f0" stroke="#b45309" stroke-width="1.4"/>
+    <!-- Inner drill tunnel dashed -->
+    <line x1="14" y1="99" x2="136" y2="99" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="4,3"/>
+    <line x1="14" y1="121" x2="136" y2="121" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="4,3"/>
+    <text x="75" y="176" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#b45309" font-weight="bold">V = 2π(0,96)^(3/2) ≈ 5,91 cm³</text>
+  </g>
+</svg>
+    <text x="64" y="874" font-size="13" font-style="italic" fill="#475569">Đáp số: ............................</text>
+    <text x="52" y="902" font-size="13.5"><tspan font-weight="bold">Câu 4 (Phần III — Có hình vẽ).</tspan> Khung trang trí hình đa giác đều 12 cạnh A_1A_2\dots A_{12}.</text>
+    <text x="52" y="920" font-size="13.5">Bạn Dũng lắp ngẫu nhiên 4 bóng đèn đỏ và 8 bóng đèn xanh vào 12 đỉnh. Gọi P là xác suất để mỗi</text>
+    <text x="52" y="938" font-size="13.5">hình vuông tạo từ 4 đỉnh đa giác đều có ít nhất 1 bóng đèn đỏ. Tính 3190P.</text>
+    <svg x="255" y="952" width="390" height="178" viewBox="0 0 320 260">
+  <rect width="320" height="260" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.2"/>
+  <!-- Center (160, 126), R = 86 -->
+  <circle cx="160" cy="126" r="86" fill="none" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3"/>
+  <!-- 12-gon vertices -->
+  <polygon points="160,40 203,51.5 234.5,83 246,126 234.5,169 203,200.5 160,212 117,200.5 85.5,169 74,126 85.5,83 117,51.5" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Inscribed squares illustrating the 3 disjoint squares -->
+  <polygon points="160,40 246,126 160,212 74,126" fill="none" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <polygon points="203,51.5 234.5,169 117,200.5 85.5,83" fill="none" stroke="#2563eb" stroke-width="1" stroke-dasharray="4,4"/>
+  <!-- 12 Vertex Bulbs -->
+  <g stroke="#1e293b" stroke-width="1.2">
+    <circle cx="160" cy="40" r="5" fill="#ef4444"/><circle cx="203" cy="51.5" r="5" fill="#3b82f6"/>
+    <circle cx="234.5" cy="83" r="5" fill="#3b82f6"/><circle cx="246" cy="126" r="5" fill="#ef4444"/>
+    <circle cx="234.5" cy="169" r="5" fill="#ef4444"/><circle cx="203" cy="200.5" r="5" fill="#3b82f6"/>
+    <circle cx="160" cy="212" r="5" fill="#3b82f6"/><circle cx="117" cy="200.5" r="5" fill="#3b82f6"/>
+    <circle cx="85.5" cy="169" r="5" fill="#ef4444"/><circle cx="74" cy="126" r="5" fill="#3b82f6"/>
+    <circle cx="85.5" cy="83" r="5" fill="#3b82f6"/><circle cx="117" cy="51.5" r="5" fill="#3b82f6"/>
+  </g>
+  <g font-family="'Times New Roman', serif" font-size="11" font-weight="bold" fill="#0f172a" text-anchor="middle">
+    <text x="160" y="29">A₁</text><text x="214" y="44">A₂</text><text x="249" y="80">A₃</text>
+    <text x="262" y="130">A₄</text><text x="250" y="177">A₅</text><text x="214" y="215">A₆</text>
+    <text x="160" y="229">A₇</text><text x="106" y="215">A₈</text><text x="70" y="177">A₉</text>
+    <text x="57" y="130">A₁₀</text><text x="69" y="80">A₁₁</text><text x="106" y="44">A₁₂</text>
+  </g>
+  <text x="160" y="249" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#475569">12 đỉnh chia thành 3 hình vuông rời nhau • 4 đèn đỏ, 8 đèn xanh</text>
+</svg>
+    <text x="64" y="1144" font-size="13" font-style="italic" fill="#475569">Đáp số: ............................</text>
+  </g>
+  <line x1="52" y1="1219" x2="848" y2="1219" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="52" y="1239" font-family="'Times New Roman', Georgia, serif" font-size="12" fill="#475569">Chương trình GDPT 2018 • Ngày thi: 11/06/2026</text>
+  <text x="848" y="1239" text-anchor="end" font-family="'Times New Roman', Georgia, serif" font-size="12.5" font-weight="bold" fill="#111827">Trang 3/4 – Mã đề thi 0101</text>
+</svg>

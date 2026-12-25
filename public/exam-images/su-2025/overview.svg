@@ -1,0 +1,48 @@
+<svg viewBox="0 0 680 250" xmlns="http://www.w3.org/2000/svg" class="exam-figure-svg">
+  <rect width="680" height="250" rx="10" fill="#fffaf3" stroke="#e7c697" stroke-width="1.5"/>
+  <text x="340" y="27" text-anchor="middle" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#7c2d12">TRỤC THỜI GIAN TRỌNG TÂM — ĐỀ LỊCH SỬ THPT 2025 (MÃ 0801)</text>
+  <line x1="80" y1="37" x2="600" y2="37" stroke="#f59e0b" stroke-width="1"/>
+  <!-- Main Axis -->
+  <line x1="35" y1="128" x2="645" y2="128" stroke="#9a3412" stroke-width="3"/>
+  <polygon points="645,122 657,128 645,134" fill="#9a3412"/>
+  <g font-family="sans-serif" text-anchor="middle">
+    <!-- Node 1: 1285 / 1427 -->
+    <circle cx="75" cy="128" r="7" fill="#b45309" stroke="#fff" stroke-width="2"/>
+    <text x="75" y="106" font-size="10.5" font-weight="bold" fill="#9a3412">1285 / 1427</text>
+    <text x="75" y="88" font-size="9" fill="#44403c">Chống Nguyên</text>
+    <text x="75" y="76" font-size="9" fill="#44403c">&amp; Lam Sơn</text>
+    <text x="75" y="152" font-size="8.5" fill="#78716c">Câu 8, 9</text>
+    <!-- Node 2: 1945 -->
+    <circle cx="178" cy="128" r="7" fill="#dc2626" stroke="#fff" stroke-width="2"/>
+    <text x="178" y="152" font-size="10.5" font-weight="bold" fill="#b91c1c">1945</text>
+    <text x="178" y="168" font-size="9" fill="#44403c">I-an-ta, LHQ</text>
+    <text x="178" y="181" font-size="9" fill="#44403c">CM Tháng 8</text>
+    <text x="178" y="110" font-size="8.5" fill="#78716c">Câu 1,2,6,12</text>
+    <!-- Node 3: 1950–1954 -->
+    <circle cx="285" cy="128" r="7" fill="#0d9488" stroke="#fff" stroke-width="2"/>
+    <text x="285" y="106" font-size="10.5" font-weight="bold" fill="#0f766e">1950 – 1954</text>
+    <text x="285" y="88" font-size="9" fill="#44403c">Liên Xô công nhận</text>
+    <text x="285" y="76" font-size="9" fill="#44403c">&amp; Điện Biên Phủ</text>
+    <text x="285" y="152" font-size="8.5" fill="#78716c">Câu 11, Đ/S 3</text>
+    <!-- Node 4: 1959–1975 -->
+    <circle cx="395" cy="128" r="7" fill="#2563eb" stroke="#fff" stroke-width="2"/>
+    <text x="395" y="152" font-size="10.5" font-weight="bold" fill="#1d4ed8">1959 – 1975</text>
+    <text x="395" y="168" font-size="9" fill="#44403c">NQ 15, ASEAN (1967)</text>
+    <text x="395" y="181" font-size="9" fill="#44403c">Chống Mỹ toàn thắng</text>
+    <text x="395" y="110" font-size="8.5" fill="#78716c">Câu 17,21, Đ/S 1</text>
+    <!-- Node 5: 1986–nay -->
+    <circle cx="515" cy="128" r="7" fill="#7c3aed" stroke="#fff" stroke-width="2"/>
+    <text x="515" y="106" font-size="10.5" font-weight="bold" fill="#6d28d9">1986 – nay</text>
+    <text x="515" y="88" font-size="9" fill="#44403c">Công cuộc Đổi mới</text>
+    <text x="515" y="76" font-size="9" fill="#44403c">"Lấy dân làm gốc"</text>
+    <text x="515" y="152" font-size="8.5" fill="#78716c">Câu 7,10, Đ/S 2</text>
+    <!-- Node 6: 2007 / 2015+ -->
+    <circle cx="605" cy="128" r="7" fill="#059669" stroke="#fff" stroke-width="2"/>
+    <text x="605" y="152" font-size="10.5" font-weight="bold" fill="#047857">2007 / 2015+</text>
+    <text x="605" y="168" font-size="9" fill="#44403c">TT Trường Sa</text>
+    <text x="605" y="181" font-size="9" fill="#44403c">Cộng đồng ASEAN</text>
+    <text x="605" y="110" font-size="8.5" fill="#78716c">Câu 3, 5</text>
+  </g>
+  <rect x="30" y="206" width="620" height="30" rx="6" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="340" y="225" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#92400e">Cấu trúc GDPT 2018: 24 câu Trắc nghiệm (6,0đ) + 4 câu Đúng/Sai kèm tư liệu gốc (4,0đ) • Thời gian: 50 phút</text>
+</svg>

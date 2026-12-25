@@ -1,0 +1,43 @@
+<svg viewBox="0 0 680 265" xmlns="http://www.w3.org/2000/svg" class="exam-figure-svg">
+  <rect width="680" height="265" rx="10" fill="#f4f8ff" stroke="#bfd3f2" stroke-width="1.5"/>
+  <text x="340" y="27" text-anchor="middle" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#1e3a8a">MA TRẬN CẤU TRÚC ĐỀ TIẾNG ANH THPT 2025 (MÃ 1101 — 40 CÂU / 50 PHÚT)</text>
+  <line x1="80" y1="37" x2="600" y2="37" stroke="#93c5fd" stroke-width="1"/>
+  <!-- 6 Blocks -->
+  <g font-family="sans-serif">
+    <rect x="20" y="52" width="202" height="88" rx="8" fill="#fff" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="121" y="72" text-anchor="middle" font-size="11" font-weight="bold" fill="#1d4ed8">1. Reading Cloze (Câu 1–5)</text>
+    <text x="121" y="90" text-anchor="middle" font-size="10" fill="#334155">Chủ đề: Travel Risks</text>
+    <text x="121" y="106" text-anchor="middle" font-size="9.5" fill="#64748b">5 câu • Điền mệnh đề/câu</text>
+    <text x="121" y="124" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#0f766e">1,25 điểm (12,5%)</text>
+
+    <rect x="239" y="52" width="202" height="88" rx="8" fill="#fff" stroke="#0d9488" stroke-width="1.5"/>
+    <text x="340" y="72" text-anchor="middle" font-size="11" font-weight="bold" fill="#0f766e">2. Đọc hiểu 1 (Câu 6–13)</text>
+    <text x="340" y="90" text-anchor="middle" font-size="10" fill="#334155">Project Farming (Smart Agri)</text>
+    <text x="340" y="106" text-anchor="middle" font-size="9.5" fill="#64748b">8 câu • Synonym, Paraphrase...</text>
+    <text x="340" y="124" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#0f766e">2,00 điểm (20%)</text>
+
+    <rect x="458" y="52" width="202" height="88" rx="8" fill="#fff" stroke="#7c3aed" stroke-width="1.5"/>
+    <text x="559" y="72" text-anchor="middle" font-size="11" font-weight="bold" fill="#6d28d9">3. Sắp xếp (Câu 14–18)</text>
+    <text x="559" y="90" text-anchor="middle" font-size="10" fill="#334155">Hội thoại, Thư, Đoạn văn</text>
+    <text x="559" y="106" text-anchor="middle" font-size="9.5" fill="#64748b">5 câu • Marvelli, Bank Card...</text>
+    <text x="559" y="124" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#6d28d9">1,25 điểm (12,5%)</text>
+
+    <rect x="20" y="156" width="202" height="88" rx="8" fill="#fff" stroke="#dc2626" stroke-width="1.5"/>
+    <text x="121" y="176" text-anchor="middle" font-size="11" font-weight="bold" fill="#b91c1c">4. Đọc hiểu 2 (Câu 19–28)</text>
+    <text x="121" y="194" text-anchor="middle" font-size="10" fill="#334155">Greenwashing (C1 Academic)</text>
+    <text x="121" y="210" text-anchor="middle" font-size="9.5" fill="#64748b">10 câu • Chèn câu, Suy luận</text>
+    <text x="121" y="228" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#b91c1c">2,50 điểm (25%)</text>
+
+    <rect x="239" y="156" width="202" height="88" rx="8" fill="#fff" stroke="#d97706" stroke-width="1.5"/>
+    <text x="340" y="176" text-anchor="middle" font-size="11" font-weight="bold" fill="#b45309">5. Quảng cáo (Câu 29–34)</text>
+    <text x="340" y="194" text-anchor="middle" font-size="10" fill="#334155">Vietnam Art Exhibition 2025</text>
+    <text x="340" y="210" text-anchor="middle" font-size="9.5" fill="#64748b">6 câu • MĐQH, Collocation</text>
+    <text x="340" y="228" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#b45309">1,50 điểm (15%)</text>
+
+    <rect x="458" y="156" width="202" height="88" rx="8" fill="#fff" stroke="#059669" stroke-width="1.5"/>
+    <text x="559" y="176" text-anchor="middle" font-size="11" font-weight="bold" fill="#047857">6. Tờ rơi Leaflet (Câu 35–40)</text>
+    <text x="559" y="194" text-anchor="middle" font-size="10" fill="#334155">How to Live Actively?</text>
+    <text x="559" y="210" text-anchor="middle" font-size="9.5" fill="#64748b">6 câu • OSASCOMP, Idiom</text>
+    <text x="559" y="228" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#047857">1,50 điểm (15%)</text>
+  </g>
+</svg>

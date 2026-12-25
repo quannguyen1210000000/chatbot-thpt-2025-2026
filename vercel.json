@@ -1,0 +1,5 @@
+{
+  "buildCommand": "node scripts/generate-svg-papers.mjs",
+  "outputDirectory": "public",
+  "cleanUrls": true
+}

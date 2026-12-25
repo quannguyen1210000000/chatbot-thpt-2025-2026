@@ -1,0 +1,26 @@
+<svg viewBox="0 0 320 260" xmlns="http://www.w3.org/2000/svg" class="exam-figure-svg math-fig">
+  <rect width="320" height="260" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.2"/>
+  <!-- Center (160, 126), R = 86 -->
+  <circle cx="160" cy="126" r="86" fill="none" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3,3"/>
+  <!-- 12-gon vertices -->
+  <polygon points="160,40 203,51.5 234.5,83 246,126 234.5,169 203,200.5 160,212 117,200.5 85.5,169 74,126 85.5,83 117,51.5" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Inscribed squares illustrating the 3 disjoint squares -->
+  <polygon points="160,40 246,126 160,212 74,126" fill="none" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <polygon points="203,51.5 234.5,169 117,200.5 85.5,83" fill="none" stroke="#2563eb" stroke-width="1" stroke-dasharray="4,4"/>
+  <!-- 12 Vertex Bulbs -->
+  <g stroke="#1e293b" stroke-width="1.2">
+    <circle cx="160" cy="40" r="5" fill="#ef4444"/><circle cx="203" cy="51.5" r="5" fill="#3b82f6"/>
+    <circle cx="234.5" cy="83" r="5" fill="#3b82f6"/><circle cx="246" cy="126" r="5" fill="#ef4444"/>
+    <circle cx="234.5" cy="169" r="5" fill="#ef4444"/><circle cx="203" cy="200.5" r="5" fill="#3b82f6"/>
+    <circle cx="160" cy="212" r="5" fill="#3b82f6"/><circle cx="117" cy="200.5" r="5" fill="#3b82f6"/>
+    <circle cx="85.5" cy="169" r="5" fill="#ef4444"/><circle cx="74" cy="126" r="5" fill="#3b82f6"/>
+    <circle cx="85.5" cy="83" r="5" fill="#3b82f6"/><circle cx="117" cy="51.5" r="5" fill="#3b82f6"/>
+  </g>
+  <g font-family="'Times New Roman', serif" font-size="11" font-weight="bold" fill="#0f172a" text-anchor="middle">
+    <text x="160" y="29">A₁</text><text x="214" y="44">A₂</text><text x="249" y="80">A₃</text>
+    <text x="262" y="130">A₄</text><text x="250" y="177">A₅</text><text x="214" y="215">A₆</text>
+    <text x="160" y="229">A₇</text><text x="106" y="215">A₈</text><text x="70" y="177">A₉</text>
+    <text x="57" y="130">A₁₀</text><text x="69" y="80">A₁₁</text><text x="106" y="44">A₁₂</text>
+  </g>
+  <text x="160" y="249" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#475569">12 đỉnh chia thành 3 hình vuông rời nhau • 4 đèn đỏ, 8 đèn xanh</text>
+</svg>

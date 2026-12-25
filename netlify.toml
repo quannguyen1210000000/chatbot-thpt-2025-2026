@@ -1,0 +1,8 @@
+[build]
+  publish = "public"
+  command = "node scripts/generate-svg-papers.mjs"
+
+[[headers]]
+  for = "/exam-images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"

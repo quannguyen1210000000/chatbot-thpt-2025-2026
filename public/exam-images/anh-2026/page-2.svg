@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1273" viewBox="0 0 900 1273">
+  <rect width="900" height="1273" fill="#ffffff"/>
+  <rect x="18" y="18" width="864" height="1237" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+  <!-- Subtle watermark -->
+  <text x="450" y="636.5" text-anchor="middle" font-family="sans-serif" font-size="46" font-weight="bold" fill="#0f172a" fill-opacity="0.025" transform="rotate(-32 450 636.5)">THPT QUỐC GIA 2026 • TIẾNG ANH</text>
+  
+    <g font-family="'Times New Roman', Georgia, serif" fill="#475569">
+      <text x="52" y="40" font-size="12" font-style="italic">Kỳ thi Tốt nghiệp THPT 2026 – Môn Tiếng Anh</text>
+      <text x="848" y="40" text-anchor="end" font-size="12" font-weight="bold">Mã đề thi 1101</text>
+      <line x1="52" y1="48" x2="848" y2="48" stroke="#cbd5e1" stroke-width="1"/>
+    </g>
+  
+  <g font-family="'Times New Roman', Georgia, serif" fill="#111827">
+    <text x="52" y="74" font-size="13.5"><tspan font-weight="bold">Question 8.</tspan> Mark the letter A, B, C or D to indicate the best arrangement of utterances:</text>
+    <text x="52" y="92" font-size="13.5">a. Customer: Here you are. Thanks for your help.</text>
+    <text x="52" y="110" font-size="13.5">b. Customer: I’ve booked an online ticket for the concert this weekend, but haven’t got the</text>
+    <text x="52" y="128" font-size="13.5">confirmation email.</text>
+    <text x="52" y="146" font-size="13.5">c. Assistant: Please show me the receipt and I’ll check it immediately.</text>
+    <text x="62" y="166" font-size="13">A. c-b-a</text>
+    <text x="257" y="166" font-size="13">B. b-c-a</text>
+    <text x="452" y="166" font-size="13">C. b-a-c</text>
+    <text x="647" y="166" font-size="13">D. a-c-b</text>
+    <text x="52" y="196" font-size="13.5"><tspan font-weight="bold">Question 9.</tspan> Mark the letter A, B, C or D to indicate the best arrangement of sentences:</text>
+    <text x="52" y="214" font-size="13.5">a. The convenience, however, carries inherent risks, because every connected device is a</text>
+    <text x="52" y="232" font-size="13.5">potential entry point for hackers.</text>
+    <text x="52" y="250" font-size="13.5">b. Smart homes have become essential features of modern life for millions of households.</text>
+    <text x="52" y="268" font-size="13.5">c. The integrated systems offer convenience, such as turning off the oven from afar or</text>
+    <text x="52" y="286" font-size="13.5">adjusting room lighting via smartphone.</text>
+    <text x="52" y="304" font-size="13.5">d. Anyone investing in smart hardware should carefully weigh the appeal of automation against</text>
+    <text x="52" y="322" font-size="13.5">the demands of cybersecurity.</text>
+    <text x="52" y="340" font-size="13.5">e. A poorly updated router or a default password left unchanged has, in several cases, allowed</text>
+    <text x="52" y="358" font-size="13.5">strangers to listen in on private conversations.</text>
+    <text x="62" y="378" font-size="13">A. b-a-c-e-d</text>
+    <text x="257" y="378" font-size="13">B. b-c-e-a-d</text>
+    <text x="452" y="378" font-size="13">C. b-c-a-e-d</text>
+    <text x="647" y="378" font-size="13">D. c-b-a-e-d</text>
+    <text x="52" y="408" font-size="13.5"><tspan font-weight="bold">Question 10.</tspan> Mark the letter A, B, C or D to indicate the best arrangement of utterances:</text>
+    <text x="52" y="426" font-size="13.5">a. Celine: Why do you say so?</text>
+    <text x="52" y="444" font-size="13.5">b. Celine: I’ve been considering taking a gap year. What’s your view?</text>
+    <text x="52" y="462" font-size="13.5">c. Celine: Thanks. I’ll think about it.</text>
+    <text x="52" y="480" font-size="13.5">d. Steward: The thing is, your studies won’t be interrupted and you’ll keep your academic</text>
+    <text x="52" y="498" font-size="13.5">momentum.</text>
+    <text x="52" y="516" font-size="13.5">e. Steward: If I were you, I would go to university right after graduating from high school.</text>
+    <text x="62" y="536" font-size="13">A. b-e-a-d-c</text>
+    <text x="257" y="536" font-size="13">B. b-a-e-d-c</text>
+    <text x="452" y="536" font-size="13">C. e-b-a-d-c</text>
+    <text x="647" y="536" font-size="13">D. b-e-d-a-c</text>
+    <text x="52" y="566" font-size="13.5"><tspan font-weight="bold">Question 11.</tspan> Mark the letter A, B, C or D to indicate the best arrangement of sentences:</text>
+    <text x="52" y="584" font-size="13.5">a. Early data from the first quarter revealed a fifteen percent reduction in peak-hour delays</text>
+    <text x="52" y="602" font-size="13.5">across the downtown core.</text>
+    <text x="52" y="620" font-size="13.5">b. Motorists entering the central zone had to pay a fee, with the generated revenue allocated</text>
+    <text x="52" y="638" font-size="13.5">for cycle lanes and bus routes.</text>
+    <text x="52" y="656" font-size="13.5">c. Years of unchecked expansion of private vehicle ownership had rendered the commute in</text>
+    <text x="52" y="674" font-size="13.5">Stoneville the slowest in the region.</text>
+    <text x="52" y="692" font-size="13.5">d. The encouraging outcomes suggested that the scheme would be expanded to other districts.</text>
+    <text x="52" y="710" font-size="13.5">e. Determined to ease gridlock, the city council introduced a congestion pricing programme</text>
+    <text x="52" y="728" font-size="13.5">last year.</text>
+    <text x="62" y="748" font-size="13">A. c-b-e-a-d</text>
+    <text x="257" y="748" font-size="13">B. c-e-b-a-d</text>
+    <text x="452" y="748" font-size="13">C. e-c-b-a-d</text>
+    <text x="647" y="748" font-size="13">D. c-e-a-b-d</text>
+    <text x="52" y="778" font-size="14.5" font-weight="bold" fill="#0f172a">PHẦN 3: ĐỌC ĐIỀN MỆNH ĐỀ — PSYCHOLOGY OF MONEY (Câu 12–16)</text>
+    <text x="52" y="798" font-size="12.5" font-style="italic" fill="#334155">Chọn phương án phù hợp nhất điền vào các chỗ trống từ (12) đến (16).</text>
+    <rect x="52" y="817" width="796" height="257" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+    <text x="66" y="835" font-size="13.5" font-weight="bold" >Read the following passage and mark the letter A, B, C or D to indicate the option that best fits each of the numbered blanks from 12 to 16.</text>
+    <text x="66" y="853" font-size="12.5"  >When a sleek Lamborghini glides past, it is normal (12) ______. Our instincts equate visible</text>
+    <text x="66" y="871" font-size="12.5"  >luxury with financial security, yet appearances often deceive.</text>
+    <text x="66" y="896" font-size="12.5"  >A large number of those who drive luxury vehicles are, in fact, only modest earners (13)</text>
+    <text x="66" y="914" font-size="12.5"  >______ to the privilege of being seen in such a car. Yet the certain thing is that they have</text>
+    <text x="66" y="932" font-size="12.5"  >one hundred thousand pounds less than they did before they got the car, or one hundred</text>
+    <text x="66" y="950" font-size="12.5"  >thousand pounds more in debt. (14) ______.</text>
+    <text x="66" y="975" font-size="12.5"  >Nobody walks around displaying a printout of their savings, (15) ______ – handbags, holiday</text>
+    <text x="66" y="993" font-size="12.5"  >villas, posts on social networks – to decide who is prospering. Contemporary marketing has</text>
+    <text x="66" y="1011" font-size="12.5"  >fed this habit, packaging the illusion of success as a saleable product. (16) ______. It</text>
+    <text x="66" y="1029" font-size="12.5"  >hides in the upgrade declined, the flashy watch never bought, and the quiet freedom of money</text>
+    <text x="66" y="1047" font-size="12.5"  >kept unspent.</text>
+    <text x="52" y="1088" font-size="13.5"><tspan font-weight="bold">Question 12.</tspan> When a sleek Lamborghini glides past, it is normal (12) ______.</text>
+    <text x="64" y="1106" font-size="13">A. concluding that whoever sits behind the wheel must be doing well</text>
+    <text x="64" y="1123" font-size="13">B. that concluded whoever sits behind the wheel must be doing well</text>
+    <text x="64" y="1140" font-size="13">C. to be concluded that whoever sits behind the wheel is doing well</text>
+    <text x="64" y="1157" font-size="13">D. to conclude that whoever sits behind the wheel must be doing well</text>
+  </g>
+  <line x1="52" y1="1219" x2="848" y2="1219" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="52" y="1239" font-family="'Times New Roman', Georgia, serif" font-size="12" fill="#475569">Chương trình GDPT 2018 • Ngày thi: 12/06/2026</text>
+  <text x="848" y="1239" text-anchor="end" font-family="'Times New Roman', Georgia, serif" font-size="12.5" font-weight="bold" fill="#111827">Trang 2/6 – Mã đề thi 1101</text>
+</svg>

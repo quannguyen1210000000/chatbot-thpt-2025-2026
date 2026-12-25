@@ -1,0 +1,36 @@
+<svg viewBox="0 0 680 230" xmlns="http://www.w3.org/2000/svg" class="exam-figure-svg">
+  <rect width="680" height="230" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="340" y="27" text-anchor="middle" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#0f172a">CẤU TRÚC ĐỀ THI TOÁN THPT QUỐC GIA 2025 (MÃ 0101 — 22 CÂU / 90 PHÚT)</text>
+  <line x1="70" y1="37" x2="610" y2="37" stroke="#94a3b8" stroke-width="1"/>
+  <g font-family="sans-serif">
+    <rect x="20" y="52" width="198" height="154" rx="8" fill="#fff" stroke="#2563eb" stroke-width="1.6"/>
+    <rect x="20" y="52" width="198" height="30" rx="8" fill="#2563eb"/>
+    <text x="119" y="72" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#fff">PHẦN I: TRẮC NGHIỆM (3,0đ)</text>
+    <text x="32" y="102" font-size="10" fill="#334155">• 12 câu (0,25đ / câu)</text>
+    <text x="32" y="120" font-size="10" fill="#334155">• Nhận biết – Thông hiểu</text>
+    <text x="32" y="138" font-size="10" fill="#334155">• Lăng trụ, Hình hộp, Q₃</text>
+    <text x="32" y="156" font-size="10" fill="#334155">• Oxyz, Nguyên hàm, CSC</text>
+    <text x="32" y="174" font-size="10" fill="#334155">• Đồ thị tiệm cận, V chóp</text>
+    <text x="32" y="194" font-size="9.5" font-weight="bold" fill="#1d4ed8">Key: 1C 2C 3C 4D 5A 6C...</text>
+
+    <rect x="241" y="52" width="198" height="154" rx="8" fill="#fff" stroke="#0d9488" stroke-width="1.6"/>
+    <rect x="241" y="52" width="198" height="30" rx="8" fill="#0d9488"/>
+    <text x="340" y="72" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#fff">PHẦN II: ĐÚNG / SAI (4,0đ)</text>
+    <text x="253" y="102" font-size="10" fill="#334155">• 4 câu × 4 ý (0,1/0,25/0,5/1đ)</text>
+    <text x="253" y="120" font-size="10" fill="#334155">• Câu 1: f(x) = x³ − 12x − 8</text>
+    <text x="253" y="138" font-size="10" fill="#334155">• Câu 2: Nồng độ thuốc thủy sản</text>
+    <text x="253" y="156" font-size="10" fill="#334155">• Câu 3: Chuyển động Oxyz</text>
+    <text x="253" y="174" font-size="10" fill="#334155">• Câu 4: Xác suất tin nhắn QC</text>
+    <text x="253" y="194" font-size="9.5" font-weight="bold" fill="#0f766e">ĐSSS • ĐSĐS • ĐSĐS • ĐĐSĐ</text>
+
+    <rect x="462" y="52" width="198" height="154" rx="8" fill="#fff" stroke="#dc2626" stroke-width="1.6"/>
+    <rect x="462" y="52" width="198" height="30" rx="8" fill="#dc2626"/>
+    <text x="561" y="72" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#fff">PHẦN III: TRẢ LỜI NGẮN (3,0đ)</text>
+    <text x="474" y="102" font-size="10" fill="#334155">• 6 câu VDC (0,5đ / câu)</text>
+    <text x="474" y="120" font-size="10" fill="#334155">• C1 Mật thư (1260) • C2 (1536)</text>
+    <text x="474" y="138" font-size="10" fill="#334155">• C3 Quy hoạch (2650)</text>
+    <text x="474" y="156" font-size="10" fill="#334155">• C4 d(AC,SD) = 1,04</text>
+    <text x="474" y="174" font-size="10" fill="#334155">• C5 Xếp sách (1008)</text>
+    <text x="474" y="194" font-size="10" fill="#334155">• C6 Chân đế chỏm cầu (96,5)</text>
+  </g>
+</svg>

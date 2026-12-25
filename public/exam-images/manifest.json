@@ -1,0 +1,296 @@
+{
+  "toan-2025": {
+    "examId": "toan-2025",
+    "title": "Đề thi Chính thức THPT Quốc gia 2025 – Môn Toán (Mã 0101)",
+    "totalPages": 4,
+    "pages": [
+      {
+        "pageNum": 1,
+        "title": "Trang 1/4",
+        "url": "exam-images/toan-2025/page-1.svg"
+      },
+      {
+        "pageNum": 2,
+        "title": "Trang 2/4",
+        "url": "exam-images/toan-2025/page-2.svg"
+      },
+      {
+        "pageNum": 3,
+        "title": "Trang 3/4",
+        "url": "exam-images/toan-2025/page-3.svg"
+      },
+      {
+        "pageNum": 4,
+        "title": "Trang 4/4",
+        "url": "exam-images/toan-2025/page-4.svg"
+      }
+    ],
+    "overviewUrl": "exam-images/toan-2025/overview.svg",
+    "figures": [
+      {
+        "questionId": "t25-q11",
+        "label": "Câu 11 (Có hình vẽ)",
+        "caption": "Đồ thị hàm số phân thức y = (ax+b)/(cx+d)",
+        "url": "exam-images/toan-2025/fig-t25-q11.svg"
+      },
+      {
+        "questionId": "t25-sa1",
+        "label": "Câu 1 (Phần III)",
+        "caption": "Sơ đồ 6 vị trí A, B, C, M, N, P trên tam giác",
+        "url": "exam-images/toan-2025/fig-t25-sa1.svg"
+      },
+      {
+        "questionId": "t25-sa4",
+        "label": "Câu 4 (Phần III — Có hình vẽ)",
+        "caption": "Hình chóp S.ABCD đáy hình thoi, H là trọng tâm △ABC",
+        "url": "exam-images/toan-2025/fig-t25-sa4.svg"
+      },
+      {
+        "questionId": "t25-sa6",
+        "label": "Câu 6 (Phần III — Có hình vẽ)",
+        "caption": "Chân đế gỗ hình chóp cụt tứ giác đều khoét lõm chỏm cầu",
+        "url": "exam-images/toan-2025/fig-t25-sa6.svg"
+      }
+    ]
+  },
+  "toan-2026": {
+    "examId": "toan-2026",
+    "title": "Đề thi Chính thức THPT Quốc gia 2026 – Môn Toán (Mã 0101)",
+    "totalPages": 4,
+    "pages": [
+      {
+        "pageNum": 1,
+        "title": "Trang 1/4",
+        "url": "exam-images/toan-2026/page-1.svg"
+      },
+      {
+        "pageNum": 2,
+        "title": "Trang 2/4",
+        "url": "exam-images/toan-2026/page-2.svg"
+      },
+      {
+        "pageNum": 3,
+        "title": "Trang 3/4",
+        "url": "exam-images/toan-2026/page-3.svg"
+      },
+      {
+        "pageNum": 4,
+        "title": "Trang 4/4",
+        "url": "exam-images/toan-2026/page-4.svg"
+      }
+    ],
+    "overviewUrl": "exam-images/toan-2026/overview.svg",
+    "figures": [
+      {
+        "questionId": "t26-q10",
+        "label": "Câu 10 (Có bảng biến thiên)",
+        "caption": "Bảng biến thiên của hàm số phân thức bậc nhất/bậc nhất",
+        "url": "exam-images/toan-2026/fig-t26-q10.svg"
+      },
+      {
+        "questionId": "t26-tf4",
+        "label": "Câu 4 (Phần II — Có hình vẽ)",
+        "caption": "Mô hình Drone bay theo đoạn MN trên vành đai bảo vệ (O; 7)",
+        "url": "exam-images/toan-2026/fig-t26-tf4.svg"
+      },
+      {
+        "questionId": "t26-sa1",
+        "label": "Câu 1 (Phần III — Có hình vẽ)",
+        "caption": "Hình lập phương ABCD.MNPQ cạnh 6 và mặt phẳng (MED)",
+        "url": "exam-images/toan-2026/fig-t26-sa1.svg"
+      },
+      {
+        "questionId": "t26-sa2",
+        "label": "Câu 2 (Phần III — Có hình vẽ)",
+        "caption": "Bảng bậc thang 15 ô vuông (5 hàng: 5–4–3–2–1)",
+        "url": "exam-images/toan-2026/fig-t26-sa2.svg"
+      },
+      {
+        "questionId": "t26-sa3",
+        "label": "Câu 3 (Phần III — Có hình vẽ)",
+        "caption": "Mặt cắt elip và hình 3D hạt cườm khoan lỗ trục Ox",
+        "url": "exam-images/toan-2026/fig-t26-sa3.svg"
+      },
+      {
+        "questionId": "t26-sa4",
+        "label": "Câu 4 (Phần III — Có hình vẽ)",
+        "caption": "Đa giác đều 12 cạnh A₁A₂…A₁₂ chia thành 3 hình vuông rời nhau",
+        "url": "exam-images/toan-2026/fig-t26-sa4.svg"
+      }
+    ]
+  },
+  "van-2025": {
+    "examId": "van-2025",
+    "title": "Đề thi Chính thức THPT Quốc gia 2025 – Môn Ngữ văn",
+    "totalPages": 2,
+    "pages": [
+      {
+        "pageNum": 1,
+        "title": "Trang 1/2",
+        "url": "exam-images/van-2025/page-1.svg"
+      },
+      {
+        "pageNum": 2,
+        "title": "Trang 2/2",
+        "url": "exam-images/van-2025/page-2.svg"
+      }
+    ],
+    "overviewUrl": "exam-images/van-2025/overview.svg",
+    "figures": []
+  },
+  "van-2026": {
+    "examId": "van-2026",
+    "title": "Đề thi Chính thức THPT Quốc gia 2026 – Môn Ngữ văn",
+    "totalPages": 2,
+    "pages": [
+      {
+        "pageNum": 1,
+        "title": "Trang 1/2",
+        "url": "exam-images/van-2026/page-1.svg"
+      },
+      {
+        "pageNum": 2,
+        "title": "Trang 2/2",
+        "url": "exam-images/van-2026/page-2.svg"
+      }
+    ],
+    "overviewUrl": "exam-images/van-2026/overview.svg",
+    "figures": []
+  },
+  "anh-2025": {
+    "examId": "anh-2025",
+    "title": "Đề thi Chính thức THPT Quốc gia 2025 – Môn Tiếng Anh (Mã 1101)",
+    "totalPages": 6,
+    "pages": [
+      {
+        "pageNum": 1,
+        "title": "Trang 1/6",
+        "url": "exam-images/anh-2025/page-1.svg"
+      },
+      {
+        "pageNum": 2,
+        "title": "Trang 2/6",
+        "url": "exam-images/anh-2025/page-2.svg"
+      },
+      {
+        "pageNum": 3,
+        "title": "Trang 3/6",
+        "url": "exam-images/anh-2025/page-3.svg"
+      },
+      {
+        "pageNum": 4,
+        "title": "Trang 4/6",
+        "url": "exam-images/anh-2025/page-4.svg"
+      },
+      {
+        "pageNum": 5,
+        "title": "Trang 5/6",
+        "url": "exam-images/anh-2025/page-5.svg"
+      },
+      {
+        "pageNum": 6,
+        "title": "Trang 6/6",
+        "url": "exam-images/anh-2025/page-6.svg"
+      }
+    ],
+    "overviewUrl": "exam-images/anh-2025/overview.svg",
+    "figures": []
+  },
+  "anh-2026": {
+    "examId": "anh-2026",
+    "title": "Đề thi Chính thức THPT Quốc gia 2026 – Môn Tiếng Anh (Mã 1101)",
+    "totalPages": 6,
+    "pages": [
+      {
+        "pageNum": 1,
+        "title": "Trang 1/6",
+        "url": "exam-images/anh-2026/page-1.svg"
+      },
+      {
+        "pageNum": 2,
+        "title": "Trang 2/6",
+        "url": "exam-images/anh-2026/page-2.svg"
+      },
+      {
+        "pageNum": 3,
+        "title": "Trang 3/6",
+        "url": "exam-images/anh-2026/page-3.svg"
+      },
+      {
+        "pageNum": 4,
+        "title": "Trang 4/6",
+        "url": "exam-images/anh-2026/page-4.svg"
+      },
+      {
+        "pageNum": 5,
+        "title": "Trang 5/6",
+        "url": "exam-images/anh-2026/page-5.svg"
+      },
+      {
+        "pageNum": 6,
+        "title": "Trang 6/6",
+        "url": "exam-images/anh-2026/page-6.svg"
+      }
+    ],
+    "overviewUrl": "exam-images/anh-2026/overview.svg",
+    "figures": []
+  },
+  "su-2025": {
+    "examId": "su-2025",
+    "title": "Đề thi Chính thức THPT Quốc gia 2025 – Môn Lịch sử (Mã 0801)",
+    "totalPages": 4,
+    "pages": [
+      {
+        "pageNum": 1,
+        "title": "Trang 1/4",
+        "url": "exam-images/su-2025/page-1.svg"
+      },
+      {
+        "pageNum": 2,
+        "title": "Trang 2/4",
+        "url": "exam-images/su-2025/page-2.svg"
+      },
+      {
+        "pageNum": 3,
+        "title": "Trang 3/4",
+        "url": "exam-images/su-2025/page-3.svg"
+      },
+      {
+        "pageNum": 4,
+        "title": "Trang 4/4",
+        "url": "exam-images/su-2025/page-4.svg"
+      }
+    ],
+    "overviewUrl": "exam-images/su-2025/overview.svg",
+    "figures": []
+  },
+  "su-2026": {
+    "examId": "su-2026",
+    "title": "Đề thi Chính thức THPT Quốc gia 2026 – Môn Lịch sử (Mã 0801)",
+    "totalPages": 4,
+    "pages": [
+      {
+        "pageNum": 1,
+        "title": "Trang 1/4",
+        "url": "exam-images/su-2026/page-1.svg"
+      },
+      {
+        "pageNum": 2,
+        "title": "Trang 2/4",
+        "url": "exam-images/su-2026/page-2.svg"
+      },
+      {
+        "pageNum": 3,
+        "title": "Trang 3/4",
+        "url": "exam-images/su-2026/page-3.svg"
+      },
+      {
+        "pageNum": 4,
+        "title": "Trang 4/4",
+        "url": "exam-images/su-2026/page-4.svg"
+      }
+    ],
+    "overviewUrl": "exam-images/su-2026/overview.svg",
+    "figures": []
+  }
+}

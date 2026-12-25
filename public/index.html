@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chatbot Đề Thi THPT Quốc Gia 2025 – 2026 | Toán · Văn · Anh · Sử</title>
+  <!-- KaTeX (hiển thị công thức Toán chuẩn đẹp; tự động fallback Unicode mượt mà nếu offline) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous"/>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="./styles.css"/>
+</head>
+<body>
+  <!-- TOP NAVIGATION BAR -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-logo">🎓</div>
+        <div class="brand-info">
+          <div class="brand-title">THPT QG AI Studio <span class="year-pill">2025 – 2026</span></div>
+          <div class="brand-sub" id="header-stats">8 đề chính thức • Toán · Văn · Anh · Sử</div>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="Điều hướng chính">
+        <button type="button" class="nav-tab active" data-tab="chat">💬 Chatbot AI</button>
+        <button type="button" class="nav-tab" data-tab="gallery">🖼️ Ảnh Đề A4</button>
+        <button type="button" class="nav-tab" data-tab="solutions">📚 Giải Chi Tiết</button>
+        <button type="button" class="nav-tab" data-tab="mock">⏱️ Thi Thử</button>
+      </nav>
+
+      <div class="header-tools">
+        <button type="button" class="btn btn-xs btn-outline" id="api-status-badge">🔑 Gemini API (Tùy chọn)</button>
+        <button type="button" class="btn btn-xs btn-ghost" id="theme-toggle-btn">🌙 Tối</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN WORKSPACE -->
+  <main class="app-main">
+    <!-- TAB 1: CHATBOT AI -->
+    <section class="tab-panel active" id="panel-chat">
+      <div class="chat-shell">
+        <div class="chat-top-bar">
+          <div class="chat-ctx-wrap">
+            <label for="chat-context-exam">Ngữ cảnh đề thi:</label>
+            <select id="chat-context-exam" class="select-control"></select>
+          </div>
+          <div class="quick-prompts" id="quick-prompts"></div>
+        </div>
+
+        <div class="chat-messages" id="chat-messages"></div>
+
+        <div class="chat-composer">
+          <textarea id="chat-input" rows="2" placeholder="Hỏi bất kỳ điều gì: 'Xem ảnh đề Toán 2026', 'Giải câu 3 phần 3 Toán 2026', 'Phân tích Những chiếc lá', 'Bảng đáp án Sử 2025'..."></textarea>
+          <button type="button" class="btn btn-primary chat-send-btn" id="chat-send-btn">Gửi ➤</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: KHO ẢNH ĐỀ THI A4 SIÊU NÉT -->
+    <section class="tab-panel" id="panel-gallery">
+      <div class="section-toolbar">
+        <div class="exam-pills" id="gallery-exam-pills"></div>
+        <div class="gallery-controls">
+          <div class="segmented">
+            <button type="button" class="seg-btn active" data-gal-mode="a4-html">📄 Tờ Đề A4 (KaTeX)</button>
+            <button type="button" class="seg-btn" data-gal-mode="svg-pages">🖼️ Kho Ảnh Trang SVG</button>
+            <button type="button" class="seg-btn" data-gal-mode="figures">📐 Hình Vẽ &amp; Sơ Đồ</button>
+          </div>
+          <label class="toggle-chip">
+            <input type="checkbox" id="gallery-toggle-ans"/>
+            <span>Hiện đáp án trên đề</span>
+          </label>
+          <div class="zoom-group">
+            <button type="button" class="btn btn-xs btn-ghost" id="gal-zoom-out">−</button>
+            <span id="gallery-zoom-label">100%</span>
+            <button type="button" class="btn btn-xs btn-ghost" id="gal-zoom-in">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-thumbs" id="gallery-thumbs"></div>
+      <div class="gallery-stage" id="gallery-stage"></div>
+    </section>
+
+    <!-- TAB 3: GIẢI CHI TIẾT TỪNG CÂU -->
+    <section class="tab-panel" id="panel-solutions">
+      <div class="section-toolbar">
+        <div class="exam-pills" id="sol-exam-pills"></div>
+        <div class="search-wrap">
+          <input type="search" id="sol-search-input" class="search-input" placeholder="🔍 Tìm nhanh câu hỏi, từ khóa (VD: hạt cườm, drone, Gutenberg, Nghị quyết 15, greenwashing...)"/>
+        </div>
+      </div>
+      <div class="sol-content" id="sol-content"></div>
+    </section>
+
+    <!-- TAB 4: PHÒNG THI THỬ -->
+    <section class="tab-panel" id="panel-mock">
+      <div class="section-toolbar">
+        <div class="exam-pills" id="mock-exam-pills"></div>
+      </div>
+      <div id="mock-root"></div>
+    </section>
+  </main>
+
+  <!-- LIGHTBOX PHÓNG TO ẢNH ĐỀ & HÌNH VẼ -->
+  <div class="modal-backdrop" id="lightbox-modal" aria-hidden="true">
+    <div class="lightbox-dialog">
+      <div class="lightbox-bar">
+        <div class="lightbox-title" id="lightbox-title">Xem ảnh đề thi</div>
+        <div class="lightbox-tools">
+          <button type="button" class="btn btn-xs btn-ghost" id="lightbox-zoom-out">🔍−</button>
+          <span id="lightbox-zoom-val">100%</span>
+          <button type="button" class="btn btn-xs btn-ghost" id="lightbox-zoom-in">🔍+</button>
+          <button type="button" class="btn btn-xs btn-primary" id="lightbox-dl-png">⬇️ Tải PNG 2x</button>
+          <button type="button" class="btn btn-xs btn-ghost" id="lightbox-close">✕ Đóng</button>
+        </div>
+      </div>
+      <div class="lightbox-stage" id="lightbox-stage"></div>
+    </div>
+  </div>
+
+  <!-- MODAL CÀI ĐẶT GEMINI API KEY -->
+  <div class="modal-backdrop" id="api-modal" aria-hidden="true">
+    <div class="dialog-card">
+      <div class="dialog-head">
+        <h3>🔑 Cài đặt Gemini API (Tùy chọn mở rộng)</h3>
+        <button type="button" class="btn btn-xs btn-ghost" id="api-modal-close">✕</button>
+      </div>
+      <p class="dialog-desc">
+        Chatbot mặc định hoạt động <strong>100% Offline tức thì</strong> trên trọn bộ 8 đề thi 2025–2026 không cần API key.
+        Nếu bạn muốn hỏi đáp tự do nâng cao (nhờ giảng sâu hơn, sinh bài tập tương tự, chấm bài văn tự luận của bạn), hãy nhập Gemini API key miễn phí từ Google AI Studio. Key chỉ lưu trên trình duyệt của bạn (<code>localStorage</code>).
+      </p>
+      <div class="form-field">
+        <label for="gemini-key-input">Gemini API Key</label>
+        <input type="password" id="gemini-key-input" placeholder="AIzaSy..."/>
+      </div>
+      <div class="form-field">
+        <label for="gemini-model-select">Model Gemini</label>
+        <select id="gemini-model-select">
+          <option value="gemini-2.5-flash">gemini-2.5-flash (Nhanh, khuyên dùng)</option>
+          <option value="gemini-2.5-pro">gemini-2.5-pro (Suy luận sâu)</option>
+          <option value="gemini-2.0-flash">gemini-2.0-flash</option>
+        </select>
+      </div>
+      <div class="dialog-foot">
+        <button type="button" class="btn btn-sm btn-ghost" id="api-clear-btn">Xóa Key (Dùng Offline)</button>
+        <button type="button" class="btn btn-sm btn-primary" id="api-save-btn">Lưu cài đặt</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "thpt-qg-chatbot-2025-2026",
+  "version": "1.0.0",
+  "description": "Chatbot & Kho Đề Thi Chính Thức THPT Quốc Gia 2025–2026 (Toán, Ngữ văn, Tiếng Anh, Lịch sử) kèm hình ảnh đề A4 siêu nét, lời giải chi tiết và phòng thi thử chấm điểm tự động.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "generate-images": "node scripts/generate-svg-papers.mjs"
+  },
+  "keywords": [
+    "THPT Quoc Gia",
+    "2025",
+    "2026",
+    "Chatbot",
+    "Toan",
+    "Ngu Van",
+    "Tieng Anh",
+    "Lich Su"
+  ],
+  "license": "MIT"
+}

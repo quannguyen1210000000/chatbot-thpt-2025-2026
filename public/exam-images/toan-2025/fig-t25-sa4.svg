@@ -1,0 +1,40 @@
+<svg viewBox="0 0 340 250" xmlns="http://www.w3.org/2000/svg" class="exam-figure-svg math-fig">
+  <rect width="340" height="250" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.2"/>
+  <!-- Rhombus ABCD: A(115,155), B(55,212), C(215,212), D(275,155), O(165,183.5) -->
+  <!-- Centroid H of ABC: (115+55+215)/3 = 128.3, (155+212+212)/3 = 193 -->
+  <!-- Apex S directly above H: S(128, 38) -->
+  <!-- Hidden edges (dashed) -->
+  <g stroke="#64748b" stroke-width="1.3" stroke-dasharray="5,4">
+    <line x1="115" y1="155" x2="275" y2="155"/> <!-- AD -->
+    <line x1="115" y1="155" x2="55" y2="212"/>  <!-- AB -->
+    <line x1="115" y1="155" x2="215" y2="212"/> <!-- AC -->
+    <line x1="55" y1="212" x2="275" y2="155"/>  <!-- BD -->
+    <line x1="128" y1="38" x2="115" y2="155"/>  <!-- SA -->
+    <line x1="128" y1="38" x2="128" y2="193" stroke="#dc2626" stroke-width="1.6"/> <!-- SH -->
+  </g>
+  <!-- Visible edges -->
+  <g stroke="#0f172a" stroke-width="1.8">
+    <line x1="55" y1="212" x2="215" y2="212"/>  <!-- BC -->
+    <line x1="215" y1="212" x2="275" y2="155"/> <!-- CD -->
+    <line x1="128" y1="38" x2="55" y2="212"/>   <!-- SB -->
+    <line x1="128" y1="38" x2="215" y2="212"/>  <!-- SC -->
+    <line x1="128" y1="38" x2="275" y2="155"/>  <!-- SD -->
+  </g>
+  <!-- Highlight distance segment from O to SD -->
+  <line x1="165" y1="183.5" x2="232" y2="121" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="128" cy="193" r="3" fill="#dc2626"/>
+  <circle cx="165" cy="183.5" r="3" fill="#2563eb"/>
+  <circle cx="128" cy="38" r="3" fill="#0f172a"/>
+  <!-- Right angle symbol at H -->
+  <polyline points="128,183 138,180 138,190" fill="none" stroke="#dc2626" stroke-width="1.2"/>
+  <g font-family="'Times New Roman', serif" font-size="13.5" font-weight="bold" fill="#0f172a">
+    <text x="124" y="28">S</text>
+    <text x="103" y="150">A</text>
+    <text x="41" y="220">B</text>
+    <text x="219" y="224">C</text>
+    <text x="282" y="158">D</text>
+    <text x="115" y="205" fill="#dc2626">H</text>
+    <text x="168" y="198" fill="#2563eb">O</text>
+  </g>
+  <text x="170" y="242" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#475569">SH = √3 ⊥ (ABCD), đáy hình thoi cạnh 2, ∠ABC = 60°</text>
+</svg>

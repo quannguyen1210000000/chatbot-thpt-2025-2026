@@ -1,0 +1,31 @@
+<svg viewBox="0 0 300 245" xmlns="http://www.w3.org/2000/svg" class="exam-figure-svg math-fig">
+  <rect width="300" height="245" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.2"/>
+  <g transform="translate(55, 22)" stroke="#1e293b" stroke-width="1.6">
+    <!-- Row 1: 5 cells -->
+    <rect x="0" y="0" width="38" height="38" fill="#f8fafc"/>
+    <rect x="38" y="0" width="38" height="38" fill="#f8fafc"/>
+    <rect x="76" y="0" width="38" height="38" fill="#f8fafc"/>
+    <rect x="114" y="0" width="38" height="38" fill="#f8fafc"/>
+    <rect x="152" y="0" width="38" height="38" fill="#dbeafe"/>
+    <!-- Row 2: 4 cells -->
+    <rect x="0" y="38" width="38" height="38" fill="#f8fafc"/>
+    <rect x="38" y="38" width="38" height="38" fill="#f8fafc"/>
+    <rect x="76" y="38" width="38" height="38" fill="#f8fafc"/>
+    <rect x="114" y="38" width="38" height="38" fill="#dbeafe"/>
+    <!-- Row 3: 3 cells -->
+    <rect x="0" y="76" width="38" height="38" fill="#f8fafc"/>
+    <rect x="38" y="76" width="38" height="38" fill="#f8fafc"/>
+    <rect x="76" y="76" width="38" height="38" fill="#dbeafe"/>
+    <!-- Row 4: 2 cells -->
+    <rect x="0" y="114" width="38" height="38" fill="#f8fafc"/>
+    <rect x="38" y="114" width="38" height="38" fill="#dbeafe"/>
+    <!-- Row 5: 1 cell -->
+    <rect x="0" y="152" width="38" height="38" fill="#dbeafe"/>
+    <!-- Mod 5 diagonal hint -->
+    <g font-family="sans-serif" font-size="10.5" fill="#1d4ed8" stroke="none" text-anchor="middle" font-weight="bold">
+      <text x="171" y="23">⋮5</text><text x="133" y="61">⋮5</text>
+      <text x="95" y="99">⋮5</text><text x="57" y="137">⋮5</text><text x="19" y="175">⋮5</text>
+    </g>
+  </g>
+  <text x="150" y="232" text-anchor="middle" font-family="sans-serif" font-size="10.5" fill="#475569">Bảng bậc thang 15 ô (5–4–3–2–1) • H = 5!·4!·3!·2!·1!</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg viewBox="0 0 680 315" xmlns="http://www.w3.org/2000/svg" class="exam-figure-svg">
+  <defs>
+    <linearGradient id="v26bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0f7ff"/><stop offset="100%" stop-color="#e6f2ec"/>
+    </linearGradient>
+    <filter id="v26sh" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1e3a5f" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="680" height="315" rx="10" fill="url(#v26bg)" stroke="#b8cfe5" stroke-width="1.5"/>
+  <text x="340" y="28" text-anchor="middle" font-family="'Times New Roman', serif" font-size="15" font-weight="bold" fill="#12355b">SƠ ĐỒ CẤU TRÚC &amp; RUBRIC ĐỀ NGỮ VĂN THPT 2026</text>
+  <line x1="115" y1="38" x2="565" y2="38" stroke="#90b4d8" stroke-width="1"/>
+  <!-- Left Card: Doc hieu + NLXH -->
+  <rect x="20" y="54" width="305" height="225" rx="9" fill="#fff" stroke="#1d4ed8" stroke-width="1.5" filter="url(#v26sh)"/>
+  <rect x="20" y="54" width="305" height="32" rx="9" fill="#1d4ed8"/>
+  <text x="172" y="75" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#fff">MẠCH 1: TRI THỨC &amp; CÔNG NGHỆ (6,0đ)</text>
+  <text x="34" y="106" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1e3a8a">I. Đọc hiểu (4,0đ) — "Code và cát" (Phan Tuấn)</text>
+  <text x="40" y="124" font-family="sans-serif" font-size="10" fill="#334155">• Máy in Gutenberg (1440) → nhân bản tri thức</text>
+  <text x="40" y="140" font-family="sans-serif" font-size="10" fill="#334155">• Đối sánh Phương Tây (hưng thịnh) vs Ottoman (trì trệ)</text>
+  <text x="40" y="156" font-family="sans-serif" font-size="10" fill="#334155">• Liên hệ AI tạo "sự cộng hưởng trí tuệ"</text>
+  <line x1="34" y1="168" x2="310" y2="168" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="34" y="187" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0f766e">II.1. NLXH (~200 chữ, 2,0đ)</text>
+  <text x="40" y="205" font-family="sans-serif" font-size="10.5" font-weight="bold" fill="#115e59">"Làm thế nào để có những Steve Jobs Việt Nam?"</text>
+  <text x="40" y="223" font-family="sans-serif" font-size="9.8" fill="#334155">① Nhận thức &amp; Khát vọng đột phá (0,5đ)</text>
+  <text x="40" y="239" font-family="sans-serif" font-size="9.8" fill="#334155">② Hành động: tự học, năng lực số, thực nghiệm (0,5đ)</text>
+  <text x="40" y="255" font-family="sans-serif" font-size="9.8" fill="#334155">③ Hệ sinh thái giáo dục &amp; khởi nghiệp (0,5đ)</text>
+  <text x="40" y="270" font-family="sans-serif" font-size="9.2" fill="#64748b">+ Hình thức, chính tả, dẫn chứng (0,5đ)</text>
+
+  <!-- Right Card: NLVH -->
+  <rect x="355" y="54" width="305" height="225" rx="9" fill="#fff" stroke="#b45309" stroke-width="1.5" filter="url(#v26sh)"/>
+  <rect x="355" y="54" width="305" height="32" rx="9" fill="#b45309"/>
+  <text x="507" y="75" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="bold" fill="#fff">MẠCH 2: NGHỊ LUẬN VĂN HỌC (4,0đ)</text>
+  <text x="369" y="106" font-family="sans-serif" font-size="11" font-weight="bold" fill="#92400e">II.2. Bài văn ~600 chữ — "Những chiếc lá"</text>
+  <text x="369" y="122" font-family="sans-serif" font-size="10" font-style="italic" fill="#78350f">Thơ văn xuôi — Nguyễn Đình Thi</text>
+  <rect x="369" y="132" width="277" height="58" rx="6" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="378" y="149" font-family="sans-serif" font-size="9.8" font-weight="bold" fill="#92400e">Hành trình cống hiến 4 mùa → Ngọn lửa bếp:</text>
+  <text x="378" y="165" font-family="sans-serif" font-size="9.5" fill="#451a03">Xuân (đón chim) → Hạ (che mát) → Thu (thắp vàng)</text>
+  <text x="378" y="180" font-family="sans-serif" font-size="9.5" fill="#451a03">Đông (rụng khô) → Chú bé quét lá → Lửa ấm, khói thơm!</text>
+  <text x="369" y="209" font-family="sans-serif" font-size="10" font-weight="bold" fill="#92400e">Đặc sắc nghệ thuật &amp; Chấm Rubric:</text>
+  <text x="375" y="225" font-family="sans-serif" font-size="9.6" fill="#334155">• Thể thơ văn xuôi giàu nhạc điệu &amp; tự sự</text>
+  <text x="375" y="241" font-family="sans-serif" font-size="9.6" fill="#334155">• Nhân hóa ("chúng ta", "reo phù phù, nhảy nhót")</text>
+  <text x="375" y="257" font-family="sans-serif" font-size="9.6" fill="#334155">• Từ láy giàu hình thanh: lao xao, quăn queo, lụi hụi...</text>
+  <text x="375" y="272" font-family="sans-serif" font-size="9.2" fill="#dc2626">! Quy định mới: 6–8 lỗi (-0,5đ), 9–12 (-1,0đ), &gt;12 (max 2đ)</text>
+
+  <text x="340" y="300" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#334155">Lần đầu tiên Bộ GD&amp;ĐT áp dụng thang Rubric kết hợp đáp án mở toàn quốc (Thi ngày 11/6/2026)</text>
+</svg>

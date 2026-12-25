@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1273" viewBox="0 0 900 1273">
+  <rect width="900" height="1273" fill="#ffffff"/>
+  <rect x="18" y="18" width="864" height="1237" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+  <!-- Subtle watermark -->
+  <text x="450" y="636.5" text-anchor="middle" font-family="sans-serif" font-size="46" font-weight="bold" fill="#0f172a" fill-opacity="0.025" transform="rotate(-32 450 636.5)">THPT QUỐC GIA 2025 • LỊCH SỬ</text>
+  
+    <g font-family="'Times New Roman', Georgia, serif" fill="#475569">
+      <text x="52" y="40" font-size="12" font-style="italic">Kỳ thi Tốt nghiệp THPT 2025 – Môn Lịch sử</text>
+      <text x="848" y="40" text-anchor="end" font-size="12" font-weight="bold">Mã đề thi 0801</text>
+      <line x1="52" y1="48" x2="848" y2="48" stroke="#cbd5e1" stroke-width="1"/>
+    </g>
+  
+  <g font-family="'Times New Roman', Georgia, serif" fill="#111827">
+    <rect x="56" y="70" width="788" height="144" rx="3" fill="#fffbeb" stroke="#d97706" stroke-width="0.9"/>
+    <text x="68" y="86" font-size="12" font-style="italic">“Đường lối đổi mới đất nước của Việt Nam (từ năm 1986) có nội dung: “Bên cạnh việc đổi mới</text>
+    <text x="68" y="102" font-size="12" font-style="italic">về tư duy kinh tế là đổi mới về chính trị. [...] việc đổi mới về chính trị phải được tiến</text>
+    <text x="68" y="118" font-size="12" font-style="italic">hành tích cực và vững chắc để không gây mất ổn định về chính trị và làm phương hại đến</text>
+    <text x="68" y="134" font-size="12" font-style="italic">toàn bộ công cuộc đổi mới. Trong việc đổi mới về chính trị, Đảng phải chú trọng đến các</text>
+    <text x="68" y="150" font-size="12" font-style="italic">vấn đề như, dân chủ hóa xã hội, “lấy dân làm gốc”, đổi mới nội dung, phương thức hoạt động</text>
+    <text x="68" y="166" font-size="12" font-style="italic">của các đoàn thể quần chúng theo phương châm: “dân biết, dân bàn, dân làm, dân kiểm</text>
+    <text x="68" y="182" font-size="12" font-style="italic">tra””.”</text>
+    <text x="68" y="198" font-size="12" font-style="italic">(Viện Sử học, Lịch sử Việt Nam, tập 15, NXB Khoa học xã hội, 2017, tr. 38)</text>
+    <text x="52" y="226" font-size="13.5"><tspan font-weight="bold">Câu 2 (Phần II).</tspan> Cho đoạn tư liệu trên về đường lối đổi mới đất nước (từ 1986):</text>
+    <text x="64" y="244" font-size="13">a) Tư tưởng “lấy dân làm gốc” trong đường lối đổi mới của Đảng là sự kế thừa truyền thống</text>
+    <text x="64" y="261" font-size="13">quý báu của dân tộc Việt Nam.</text>
+    <text x="64" y="278" font-size="13">b) Theo đoạn tư liệu trên, bên cạnh đổi mới về tư duy kinh tế, Đảng coi trọng đổi mới về</text>
+    <text x="64" y="295" font-size="13">chính trị.</text>
+    <text x="64" y="312" font-size="13">c) Việc thực hiện đổi mới về tư duy kinh tế và đổi mới về chính trị (1986 – nay) đã giải</text>
+    <text x="64" y="329" font-size="13">phóng hoàn toàn sức dân, qua đó phát huy được mọi nguồn lực của nhân dân trong nền kinh tế</text>
+    <text x="64" y="346" font-size="13">thị trường.</text>
+    <text x="64" y="363" font-size="13">d) Những thành tựu đạt được từ công cuộc Đổi mới của Đảng (1986 – nay) đã tạo cơ đồ, tiềm</text>
+    <text x="64" y="380" font-size="13">lực, vị thế và uy tín quốc tế mới cho đất nước.</text>
+    <rect x="56" y="403" width="788" height="128" rx="3" fill="#fffbeb" stroke="#d97706" stroke-width="0.9"/>
+    <text x="68" y="419" font-size="12" font-style="italic">“Sự kiện Liên Xô công nhận Việt Nam, hai nước đặt quan hệ ngoại giao [1950] có ý nghĩa đặc</text>
+    <text x="68" y="435" font-size="12" font-style="italic">biệt quan trọng, đặt cơ sở nền tảng cho quan hệ hợp tác toàn diện giữa hai nước, phù hợp</text>
+    <text x="68" y="451" font-size="12" font-style="italic">với lợi ích của nhân dân Việt Nam, Liên Xô, được dư luận tiến bộ trên thế giới đồng tình,</text>
+    <text x="68" y="467" font-size="12" font-style="italic">ủng hộ, tạo điều kiện để các nước khác công nhận Việt Nam trên trường quốc tế, chấm dứt</text>
+    <text x="68" y="483" font-size="12" font-style="italic">thời kì cuộc kháng chiến ở thế bị bao vây, mở ra cơ hội thực tiễn trong việc phối hợp hành</text>
+    <text x="68" y="499" font-size="12" font-style="italic">động và nhận được sự ủng hộ, giúp đỡ của quốc tế một cách trực tiếp.”</text>
+    <text x="68" y="515" font-size="12" font-style="italic">(Nguyễn Mạnh Hà, Vũ Thị Hồng Dung, Tạp chí Lí luận chính trị, số 12, 2019, tr. 59)</text>
+    <text x="52" y="543" font-size="13.5"><tspan font-weight="bold">Câu 3 (Phần II).</tspan> Cho đoạn tư liệu trên về quan hệ ngoại giao Việt Nam – Liên Xô (1950):</text>
+    <text x="64" y="561" font-size="13">a) Liên Xô công nhận và chính thức thiết lập quan hệ ngoại giao với nước Việt Nam Dân chủ</text>
+    <text x="64" y="578" font-size="13">Cộng hòa ngay sau thắng lợi của Cách mạng tháng Tám năm 1945.</text>
+    <text x="64" y="595" font-size="13">b) Việc Liên Xô công nhận và đặt quan hệ ngoại giao (1950) góp phần tạo điều kiện để các</text>
+    <text x="64" y="612" font-size="13">nước khác công nhận Việt Nam, chấm dứt thế bị bao vây cô lập.</text>
+    <text x="64" y="629" font-size="13">c) Sự kiện năm 1950 đặt nền tảng cho quan hệ hợp tác toàn diện, mở ra cơ hội để Việt Nam</text>
+    <text x="64" y="646" font-size="13">nhận được sự ủng hộ, giúp đỡ quốc tế trực tiếp trong kháng chiến.</text>
+    <text x="64" y="663" font-size="13">d) Sự giúp đỡ trực tiếp của Liên Xô là nhân tố chủ quan duy nhất quyết định thắng lợi của</text>
+    <text x="64" y="680" font-size="13">nhân dân Việt Nam trong hai cuộc kháng chiến (1945 – 1975).</text>
+    <rect x="56" y="703" width="788" height="128" rx="3" fill="#fffbeb" stroke="#d97706" stroke-width="0.9"/>
+    <text x="68" y="719" font-size="12" font-style="italic">“Cách mạng Tháng Tám thành công, nước Việt Nam Dân chủ Cộng hòa ra đời, ngoại giao Việt</text>
+    <text x="68" y="735" font-size="12" font-style="italic">Nam đứng trước một thách thức lớn khi nhiều lực lượng ngoại bang có mặt trên đất nước mà</text>
+    <text x="68" y="751" font-size="12" font-style="italic">chưa có một quốc gia nào thực sự ủng hộ nhà nước độc lập non trẻ. Từ đó, cuộc đấu tranh</text>
+    <text x="68" y="767" font-size="12" font-style="italic">bảo vệ nền độc lập và thống nhất được tiến hành suốt 30 năm (1945 – 1975). Cùng với những</text>
+    <text x="68" y="783" font-size="12" font-style="italic">chiến thắng quân sự và thắng lợi ngoại giao, [...]”</text>
+    <text x="68" y="799" font-size="12" font-style="italic">(Vũ Dương Ninh, Lịch sử quan hệ đối ngoại Việt Nam 1940–2020, NXB CTQG Sự thật, 2021, tr.</text>
+    <text x="68" y="815" font-size="12" font-style="italic">416)</text>
+    <text x="52" y="843" font-size="13.5"><tspan font-weight="bold">Câu 4 (Phần II).</tspan> Cho đoạn tư liệu trên về ngoại giao Việt Nam giai đoạn 1945 – 1975:</text>
+    <text x="64" y="861" font-size="13">a) Ngay sau Cách mạng tháng Tám 1945, ngoại giao Việt Nam đứng trước thách thức lớn khi</text>
+    <text x="64" y="878" font-size="13">chưa có quốc gia nào công nhận nhà nước độc lập non trẻ.</text>
+    <text x="64" y="895" font-size="13">b) Trong suốt 30 năm (1945 – 1975), mặt trận ngoại giao luôn giữ vai trò quyết định duy</text>
+    <text x="64" y="912" font-size="13">nhất, thay thế cho thắng lợi quân sự trên chiến trường.</text>
+    <text x="64" y="929" font-size="13">c) Ngay trong năm 1945, nước Việt Nam Dân chủ Cộng hòa đã thiết lập quan hệ ngoại giao</text>
+    <text x="64" y="946" font-size="13">chính thức với cả Liên Xô và Mỹ.</text>
+    <text x="64" y="963" font-size="13">d) Hoạt động đối ngoại Việt Nam giai đoạn 1945 – 1975 hoàn toàn phụ thuộc vào sự sắp đặt</text>
+    <text x="64" y="980" font-size="13">của các cường quốc trong Trật tự hai cực I-an-ta.</text>
+    <text x="450" y="1017" text-anchor="middle" font-size="13.5" font-weight="bold">---------------- HẾT ----------------</text>
+    <text x="450" y="1037" text-anchor="middle" font-size="12" font-style="italic" fill="#475569">- Thí sinh không được sử dụng tài liệu. Giám thị không giải thích gì thêm.</text>
+  </g>
+  <line x1="52" y1="1219" x2="848" y2="1219" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="52" y="1239" font-family="'Times New Roman', Georgia, serif" font-size="12" fill="#475569">Chương trình GDPT 2018 • Ngày thi: 27/06/2025</text>
+  <text x="848" y="1239" text-anchor="end" font-family="'Times New Roman', Georgia, serif" font-size="12.5" font-weight="bold" fill="#111827">Trang 4/4 – Mã đề thi 0801</text>
+</svg>
